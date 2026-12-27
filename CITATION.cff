@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this companion archive, please cite the manuscript referenced under preferred-citation."
 title: "Companion archive for: Agents That Share a Storage Cluster: Coordinating Language-Model Agents for Tiering, Repair and Rebalancing"
 type: software
-license: [MIT, CC-BY-4.0]
+license: CC-BY-4.0
+license-url: "https://github.com/divya0795/storage-agents-coordination-companion/blob/main/LICENSE"
 authors:
   - family-names: Chukkapalli
     given-names: Divya
