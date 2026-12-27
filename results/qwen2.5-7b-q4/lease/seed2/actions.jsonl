@@ -1,0 +1,596 @@
+{"t_h": 0.0, "agent": "tiering", "op": "promote", "pg": 80, "status": "started", "op_id": 0, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 0.0, "agent": "tiering", "op": "promote", "pg": 320, "status": "started", "op_id": 1, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 0.0, "agent": "tiering", "op": "promote", "pg": 5, "status": "refused", "reason": "drive d17 already has an optimisation transfer"}
+{"t_h": 0.0, "agent": "tiering", "op": "promote", "pg": 80, "retry": true, "status": "refused", "reason": "pg 80 busy: tier in progress"}
+{"t_h": 0.0, "agent": "tiering", "op": "promote", "pg": 320, "retry": true, "status": "refused", "reason": "pg 320 busy: tier in progress"}
+{"t_h": 0.0, "agent": "rebalance", "op": "move", "pg": 336, "src": 6, "dst": 60, "status": "started", "op_id": 2, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 0.0, "agent": "rebalance", "op": "move", "pg": 288, "src": 6, "dst": 11, "status": "refused", "reason": "drive d6 already has an optimisation transfer"}
+{"t_h": 0.0, "agent": "rebalance", "op": "move", "pg": 43, "src": 5, "dst": 60, "status": "refused", "reason": "drive d60 already has an optimisation transfer"}
+{"t_h": 0.0, "agent": "rebalance", "op": "move", "pg": 336, "src": 6, "dst": 60, "retry": true, "status": "refused", "reason": "pg 336 busy: rebal in progress"}
+{"t_h": 0.0, "agent": "rebalance", "op": "move", "pg": 330, "src": 7, "dst": 63, "retry": true, "status": "started", "op_id": 3, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 2.0, "agent": "tiering", "op": "promote", "pg": 82, "status": "started", "op_id": 4, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 2.0, "agent": "tiering", "op": "promote", "pg": 368, "status": "started", "op_id": 5, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 2.0, "agent": "tiering", "op": "promote", "pg": 394, "status": "refused", "reason": "drive d32 already has an optimisation transfer"}
+{"t_h": 2.0, "agent": "tiering", "op": "promote", "pg": 82, "retry": true, "status": "refused", "reason": "pg 82 busy: tier in progress"}
+{"t_h": 2.0, "agent": "tiering", "op": "promote", "pg": 368, "retry": true, "status": "refused", "reason": "pg 368 busy: tier in progress"}
+{"t_h": 2.0, "agent": "rebalance", "op": "move", "pg": 330, "src": 7, "dst": 63, "status": "invalid", "reason": "pg 330 has no replica on d7"}
+{"t_h": 4.0, "agent": "tiering", "op": "promote", "pg": 253, "status": "started", "op_id": 6, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "tiering", "op": "promote", "pg": 394, "status": "started", "op_id": 7, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "tiering", "op": "demote", "pg": 435, "status": "refused", "reason": "drive d48 already has an optimisation transfer"}
+{"t_h": 4.0, "agent": "tiering", "op": "promote", "pg": 253, "retry": true, "status": "refused", "reason": "pg 253 busy: tier in progress"}
+{"t_h": 4.0, "agent": "tiering", "op": "promote", "pg": 394, "retry": true, "status": "refused", "reason": "pg 394 busy: tier in progress"}
+{"t_h": 4.0, "agent": "rebalance", "op": "move", "pg": 43, "src": 5, "dst": 62, "status": "started", "op_id": 8, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "rebalance", "op": "move", "pg": 322, "src": 5, "dst": 62, "status": "refused", "reason": "drive d5 already has an optimisation transfer"}
+{"t_h": 4.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 20, "dst": 62, "status": "refused", "reason": "drive d62 already has an optimisation transfer"}
+{"t_h": 4.0, "agent": "rebalance", "op": "move", "pg": 43, "src": 5, "dst": 62, "retry": true, "status": "refused", "reason": "pg 43 busy: rebal in progress"}
+{"t_h": 4.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 4, "dst": 11, "retry": true, "status": "started", "op_id": 9, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 20, "dst": 11, "retry": true, "status": "refused", "reason": "drive d11 already has an optimisation transfer"}
+{"t_h": 6.0, "agent": "tiering", "op": "promote", "pg": 504, "status": "started", "op_id": 10, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 6.0, "agent": "tiering", "op": "promote", "pg": 53, "status": "started", "op_id": 11, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 6.0, "agent": "tiering", "op": "promote", "pg": 17, "status": "started", "op_id": 12, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 6.0, "agent": "rebalance", "op": "move", "pg": 330, "src": 21, "dst": 10, "status": "started", "op_id": 13, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 6.0, "agent": "rebalance", "op": "move", "pg": 169, "src": 21, "dst": 59, "status": "refused", "reason": "drive d21 already has an optimisation transfer"}
+{"t_h": 6.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 20, "dst": 59, "retry": true, "status": "refused", "reason": "drive d20 already has an optimisation transfer"}
+{"t_h": 6.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 20, "dst": 59, "retry": true, "status": "refused", "reason": "drive d20 already has an optimisation transfer"}
+{"t_h": 6.0, "agent": "rebalance", "op": "move", "pg": 330, "src": 21, "dst": 10, "retry": true, "status": "refused", "reason": "pg 330 busy: rebal in progress"}
+{"t_h": 8.0, "agent": "tiering", "op": "promote", "pg": 381, "status": "started", "op_id": 14, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 8.0, "agent": "tiering", "op": "promote", "pg": 33, "status": "started", "op_id": 15, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 8.0, "agent": "tiering", "op": "promote", "pg": 400, "status": "refused", "reason": "drive d19 already has an optimisation transfer"}
+{"t_h": 8.0, "agent": "rebalance", "op": "move", "pg": 330, "src": 21, "dst": 10, "status": "invalid", "reason": "pg 330 has no replica on d21"}
+{"t_h": 8.0, "agent": "rebalance", "op": "move", "pg": 322, "src": 5, "dst": 15, "status": "started", "op_id": 16, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 8.0, "agent": "rebalance", "op": "move", "pg": 332, "src": 5, "dst": 15, "status": "refused", "reason": "drive d5 already has an optimisation transfer"}
+{"t_h": 8.0, "agent": "rebalance", "op": "move", "pg": 322, "src": 5, "dst": 59, "retry": true, "status": "refused", "reason": "pg 322 busy: rebal in progress"}
+{"t_h": 10.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 20, "dst": 59, "status": "started", "op_id": 17, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 10.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 20, "dst": 59, "status": "refused", "reason": "drive d20 already has an optimisation transfer"}
+{"t_h": 10.0, "agent": "rebalance", "op": "move", "pg": 171, "src": 7, "dst": 59, "status": "refused", "reason": "drive d59 already has an optimisation transfer"}
+{"t_h": 10.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 20, "dst": 59, "retry": true, "status": "refused", "reason": "pg 157 busy: rebal in progress"}
+{"t_h": 12.0, "agent": "rebalance", "op": "move", "pg": 171, "src": 7, "dst": 61, "status": "started", "op_id": 18, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 12.0, "agent": "rebalance", "op": "move", "pg": 262, "src": 7, "dst": 61, "status": "refused", "reason": "drive d7 already has an optimisation transfer"}
+{"t_h": 12.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 3, "dst": 12, "status": "started", "op_id": 19, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 12.0, "agent": "rebalance", "op": "move", "pg": 171, "src": 7, "dst": 61, "retry": true, "status": "refused", "reason": "pg 171 busy: rebal in progress"}
+{"t_h": 12.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 3, "dst": 12, "retry": true, "status": "refused", "reason": "pg 12 busy: rebal in progress"}
+{"t_h": 14.0, "agent": "tiering", "op": "promote", "pg": 119, "status": "started", "op_id": 20, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 14.0, "agent": "tiering", "op": "promote", "pg": 296, "status": "refused", "reason": "drive d7 already has an optimisation transfer"}
+{"t_h": 14.0, "agent": "tiering", "op": "promote", "pg": 431, "status": "started", "op_id": 21, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 14.0, "agent": "tiering", "op": "promote", "pg": 119, "retry": true, "status": "refused", "reason": "pg 119 busy: tier in progress"}
+{"t_h": 14.0, "agent": "tiering", "op": "promote", "pg": 431, "retry": true, "status": "refused", "reason": "pg 431 busy: tier in progress"}
+{"t_h": 14.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 2, "dst": 13, "status": "started", "op_id": 22, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 14.0, "agent": "rebalance", "op": "move", "pg": 374, "src": 2, "dst": 47, "status": "refused", "reason": "drive d2 already has an optimisation transfer"}
+{"t_h": 14.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 2, "dst": 13, "retry": true, "status": "refused", "reason": "pg 157 busy: rebal in progress"}
+{"t_h": 16.0, "agent": "rebalance", "op": "move", "pg": 7, "src": 4, "dst": 58, "status": "started", "op_id": 23, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 16.0, "agent": "rebalance", "op": "move", "pg": 451, "src": 4, "dst": 30, "status": "refused", "reason": "drive d4 already has an optimisation transfer"}
+{"t_h": 16.0, "agent": "rebalance", "op": "move", "pg": 272, "src": 18, "dst": 58, "status": "refused", "reason": "drive d58 already has an optimisation transfer"}
+{"t_h": 16.0, "agent": "rebalance", "op": "move", "pg": 7, "src": 4, "dst": 58, "retry": true, "status": "refused", "reason": "pg 7 busy: rebal in progress"}
+{"t_h": 16.0, "agent": "rebalance", "op": "move", "pg": 288, "src": 6, "dst": 30, "retry": true, "status": "started", "op_id": 24, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 16.0, "agent": "rebalance", "op": "move", "pg": 502, "src": 6, "dst": 30, "retry": true, "status": "refused", "reason": "drive d6 already has an optimisation transfer"}
+{"t_h": 18.0, "agent": "rebalance", "op": "move", "pg": 288, "src": 6, "dst": 30, "status": "invalid", "reason": "pg 288 has no replica on d6"}
+{"t_h": 18.0, "agent": "rebalance", "op": "move", "pg": 508, "src": 50, "dst": 60, "status": "started", "op_id": 25, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 20.0, "agent": "tiering", "op": "promote", "pg": 172, "status": "started", "op_id": 26, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 20.0, "agent": "tiering", "op": "promote", "pg": 99, "status": "started", "op_id": 27, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 20.0, "agent": "tiering", "op": "promote", "pg": 308, "status": "started", "op_id": 28, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 22.0, "agent": "tiering", "op": "promote", "pg": 359, "status": "started", "op_id": 29, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 22.0, "agent": "tiering", "op": "promote", "pg": 181, "status": "started", "op_id": 30, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 22.0, "agent": "tiering", "op": "promote", "pg": 5, "status": "refused", "reason": "drive d42 already has an optimisation transfer"}
+{"t_h": 22.0, "agent": "tiering", "op": "promote", "pg": 359, "retry": true, "status": "refused", "reason": "pg 359 busy: tier in progress"}
+{"t_h": 22.0, "agent": "tiering", "op": "promote", "pg": 181, "retry": true, "status": "refused", "reason": "pg 181 busy: tier in progress"}
+{"t_h": 22.0, "agent": "rebalance", "op": "move", "pg": 508, "src": 50, "dst": 60, "status": "invalid", "reason": "pg 508 has no replica on d50"}
+{"t_h": 24.0, "agent": "tiering", "op": "promote", "pg": 429, "status": "started", "op_id": 31, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 24.0, "agent": "tiering", "op": "promote", "pg": 5, "status": "started", "op_id": 32, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 24.0, "agent": "rebalance", "op": "move", "pg": 272, "src": 18, "dst": 31, "status": "refused", "reason": "drive d18 already has an optimisation transfer"}
+{"t_h": 24.0, "agent": "rebalance", "op": "move", "pg": 171, "src": 18, "dst": 31, "status": "refused", "reason": "drive d18 already has an optimisation transfer"}
+{"t_h": 24.0, "agent": "rebalance", "op": "move", "pg": 169, "src": 21, "dst": 31, "status": "refused", "reason": "drive d21 already has an optimisation transfer"}
+{"t_h": 26.0, "agent": "tiering", "op": "promote", "pg": 133, "status": "started", "op_id": 33, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 26.0, "agent": "tiering", "op": "promote", "pg": 221, "status": "refused", "reason": "drive d39 already has an optimisation transfer"}
+{"t_h": 26.0, "agent": "tiering", "op": "promote", "pg": 333, "status": "started", "op_id": 34, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 26.0, "agent": "tiering", "op": "promote", "pg": 133, "retry": true, "status": "refused", "reason": "pg 133 busy: tier in progress"}
+{"t_h": 26.0, "agent": "tiering", "op": "promote", "pg": 333, "retry": true, "status": "refused", "reason": "pg 333 busy: tier in progress"}
+{"t_h": 26.0, "agent": "rebalance", "op": "move", "pg": 474, "src": 22, "dst": 45, "status": "started", "op_id": 35, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 26.0, "agent": "rebalance", "op": "move", "pg": 213, "src": 22, "dst": 31, "status": "refused", "reason": "drive d22 already has an optimisation transfer"}
+{"t_h": 26.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 20, "dst": 31, "status": "started", "op_id": 36, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 26.0, "agent": "rebalance", "op": "move", "pg": 474, "src": 22, "dst": 45, "retry": true, "status": "refused", "reason": "pg 474 busy: rebal in progress"}
+{"t_h": 26.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 20, "dst": 31, "retry": true, "status": "refused", "reason": "pg 84 busy: rebal in progress"}
+{"t_h": 28.0, "agent": "rebalance", "op": "move", "pg": 171, "src": 18, "dst": 47, "status": "started", "op_id": 37, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 28.0, "agent": "rebalance", "op": "move", "pg": 272, "src": 18, "dst": 15, "status": "refused", "reason": "drive d18 already has an optimisation transfer"}
+{"t_h": 28.0, "agent": "rebalance", "op": "move", "pg": 272, "src": 18, "dst": 15, "retry": true, "status": "refused", "reason": "drive d18 already has an optimisation transfer"}
+{"t_h": 28.0, "agent": "rebalance", "op": "move", "pg": 171, "src": 18, "dst": 42, "retry": true, "status": "refused", "reason": "pg 171 busy: rebal in progress"}
+{"t_h": 30.0, "agent": "rebalance", "op": "move", "pg": 480, "src": 23, "dst": 42, "status": "started", "op_id": 38, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 30.0, "agent": "rebalance", "op": "move", "pg": 43, "src": 23, "dst": 15, "status": "refused", "reason": "drive d23 already has an optimisation transfer"}
+{"t_h": 30.0, "agent": "rebalance", "op": "move", "pg": 169, "src": 21, "dst": 15, "status": "started", "op_id": 39, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 30.0, "agent": "rebalance", "op": "move", "pg": 480, "src": 23, "dst": 42, "retry": true, "status": "refused", "reason": "pg 480 busy: rebal in progress"}
+{"t_h": 30.0, "agent": "rebalance", "op": "move", "pg": 169, "src": 21, "dst": 15, "retry": true, "status": "refused", "reason": "pg 169 busy: rebal in progress"}
+{"t_h": 32.0, "agent": "tiering", "op": "promote", "pg": 125, "status": "started", "op_id": 40, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 32.0, "agent": "tiering", "op": "promote", "pg": 210, "status": "started", "op_id": 41, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 32.0, "agent": "tiering", "op": "demote", "pg": 333, "status": "refused", "reason": "drive d21 already has an optimisation transfer"}
+{"t_h": 32.0, "agent": "tiering", "op": "promote", "pg": 125, "retry": true, "status": "refused", "reason": "pg 125 busy: tier in progress"}
+{"t_h": 32.0, "agent": "tiering", "op": "promote", "pg": 210, "retry": true, "status": "refused", "reason": "pg 210 busy: tier in progress"}
+{"t_h": 32.0, "agent": "rebalance", "op": "move", "pg": 169, "src": 21, "dst": 15, "status": "refused", "reason": "drive d21 already has an optimisation transfer"}
+{"t_h": 32.0, "agent": "rebalance", "op": "move", "pg": 503, "src": 53, "dst": 11, "status": "refused", "reason": "drive d53 already has an optimisation transfer"}
+{"t_h": 34.0, "agent": "tiering", "op": "promote", "pg": 360, "status": "started", "op_id": 42, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 34.0, "agent": "tiering", "op": "promote", "pg": 432, "status": "started", "op_id": 43, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 34.0, "agent": "rebalance", "op": "move", "pg": 304, "src": 55, "dst": 43, "status": "started", "op_id": 44, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 34.0, "agent": "rebalance", "op": "move", "pg": 507, "src": 55, "dst": 43, "status": "refused", "reason": "drive d55 already has an optimisation transfer"}
+{"t_h": 34.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 52, "dst": 11, "status": "started", "op_id": 45, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 34.0, "agent": "rebalance", "op": "move", "pg": 304, "src": 55, "dst": 43, "retry": true, "status": "refused", "reason": "pg 304 busy: rebal in progress"}
+{"t_h": 34.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 52, "dst": 11, "retry": true, "status": "refused", "reason": "pg 84 busy: rebal in progress"}
+{"t_h": 36.0, "agent": "tiering", "op": "promote", "pg": 226, "status": "started", "op_id": 46, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 36.0, "agent": "tiering", "op": "promote", "pg": 498, "status": "started", "op_id": 47, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 36.0, "agent": "tiering", "op": "demote", "pg": 80, "status": "refused", "reason": "drive d17 already has an optimisation transfer"}
+{"t_h": 36.0, "agent": "tiering", "op": "promote", "pg": 226, "retry": true, "status": "refused", "reason": "pg 226 busy: tier in progress"}
+{"t_h": 36.0, "agent": "tiering", "op": "promote", "pg": 498, "retry": true, "status": "refused", "reason": "pg 498 busy: tier in progress"}
+{"t_h": 36.0, "agent": "rebalance", "op": "move", "pg": 503, "src": 53, "dst": 29, "status": "started", "op_id": 48, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 36.0, "agent": "rebalance", "op": "move", "pg": 112, "src": 53, "dst": 14, "status": "refused", "reason": "drive d53 already has an optimisation transfer"}
+{"t_h": 36.0, "agent": "rebalance", "op": "move", "pg": 213, "src": 22, "dst": 29, "status": "refused", "reason": "drive d29 already has an optimisation transfer"}
+{"t_h": 36.0, "agent": "rebalance", "op": "move", "pg": 503, "src": 53, "dst": 29, "retry": true, "status": "refused", "reason": "pg 503 busy: rebal in progress"}
+{"t_h": 36.0, "agent": "rebalance", "op": "move", "pg": 112, "src": 53, "dst": 14, "retry": true, "status": "refused", "reason": "drive d53 already has an optimisation transfer"}
+{"t_h": 36.0, "agent": "rebalance", "op": "move", "pg": 213, "src": 22, "dst": 29, "retry": true, "status": "refused", "reason": "drive d29 already has an optimisation transfer"}
+{"t_h": 38.0, "agent": "tiering", "op": "promote", "pg": 473, "status": "started", "op_id": 49, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 38.0, "agent": "tiering", "op": "promote", "pg": 27, "status": "started", "op_id": 50, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 38.0, "agent": "tiering", "op": "promote", "pg": 384, "status": "started", "op_id": 51, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 38.0, "agent": "rebalance", "op": "move", "pg": 503, "src": 53, "dst": 29, "status": "invalid", "reason": "pg 503 has no replica on d53"}
+{"t_h": 40.0, "agent": "tiering", "op": "promote", "pg": 185, "status": "started", "op_id": 52, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 40.0, "agent": "tiering", "op": "promote", "pg": 265, "status": "started", "op_id": 53, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 40.0, "agent": "tiering", "op": "promote", "pg": 279, "status": "refused", "reason": "drive d53 already has an optimisation transfer"}
+{"t_h": 40.0, "agent": "rebalance", "op": "move", "pg": 503, "src": 53, "dst": 29, "status": "refused", "reason": "drive d53 already has an optimisation transfer"}
+{"t_h": 40.0, "agent": "rebalance", "op": "move", "pg": 112, "src": 19, "dst": 14, "status": "started", "op_id": 54, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 40.0, "agent": "rebalance", "op": "move", "pg": 112, "src": 19, "dst": 14, "retry": true, "status": "refused", "reason": "pg 112 busy: rebal in progress"}
+{"t_h": 42.0, "agent": "rebalance", "op": "move", "pg": 213, "src": 22, "dst": 31, "status": "started", "op_id": 55, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 42.0, "agent": "rebalance", "op": "move", "pg": 117, "src": 22, "dst": 31, "status": "refused", "reason": "drive d22 already has an optimisation transfer"}
+{"t_h": 42.0, "agent": "rebalance", "op": "move", "pg": 103, "src": 50, "dst": 31, "status": "refused", "reason": "drive d31 already has an optimisation transfer"}
+{"t_h": 42.0, "agent": "rebalance", "op": "move", "pg": 213, "src": 22, "dst": 31, "retry": true, "status": "refused", "reason": "pg 213 busy: rebal in progress"}
+{"t_h": 44.0, "agent": "rebalance", "op": "move", "pg": 299, "src": 16, "dst": 56, "status": "started", "op_id": 56, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 44.0, "agent": "rebalance", "op": "move", "pg": 265, "src": 16, "dst": 8, "status": "refused", "reason": "drive d16 already has an optimisation transfer"}
+{"t_h": 44.0, "agent": "rebalance", "op": "move", "pg": 299, "src": 16, "dst": 56, "retry": true, "status": "refused", "reason": "pg 299 busy: rebal in progress"}
+{"t_h": 46.0, "agent": "tiering", "op": "promote", "pg": 13, "status": "started", "op_id": 57, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 46.0, "agent": "tiering", "op": "promote", "pg": 221, "status": "started", "op_id": 58, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 46.0, "agent": "tiering", "op": "promote", "pg": 251, "status": "refused", "reason": "drive d52 already has an optimisation transfer"}
+{"t_h": 46.0, "agent": "tiering", "op": "promote", "pg": 221, "retry": true, "status": "refused", "reason": "pg 221 busy: tier in progress"}
+{"t_h": 46.0, "agent": "tiering", "op": "promote", "pg": 13, "retry": true, "status": "refused", "reason": "pg 13 busy: tier in progress"}
+{"t_h": 46.0, "agent": "rebalance", "op": "move", "pg": 262, "src": 7, "dst": 58, "status": "refused", "reason": "drive d7 already has an optimisation transfer"}
+{"t_h": 46.0, "agent": "rebalance", "op": "move", "pg": 366, "src": 40, "dst": 9, "status": "refused", "reason": "drive d40 already has an optimisation transfer"}
+{"t_h": 48.0, "agent": "tiering", "op": "promote", "pg": 354, "status": "started", "op_id": 59, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 48.0, "agent": "tiering", "op": "promote", "pg": 167, "status": "started", "op_id": 60, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 48.0, "agent": "tiering", "op": "promote", "pg": 462, "status": "refused", "reason": "drive d9 already has an optimisation transfer"}
+{"t_h": 48.0, "agent": "tiering", "op": "promote", "pg": 354, "retry": true, "status": "refused", "reason": "pg 354 busy: tier in progress"}
+{"t_h": 48.0, "agent": "tiering", "op": "promote", "pg": 167, "retry": true, "status": "refused", "reason": "pg 167 busy: tier in progress"}
+{"t_h": 48.0, "agent": "rebalance", "op": "move", "pg": 155, "src": 41, "dst": 57, "status": "refused", "reason": "drive d41 already has an optimisation transfer"}
+{"t_h": 48.0, "agent": "rebalance", "op": "move", "pg": 366, "src": 40, "dst": 9, "status": "refused", "reason": "drive d9 already has an optimisation transfer"}
+{"t_h": 50.0, "agent": "tiering", "op": "promote", "pg": 400, "status": "started", "op_id": 61, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 50.0, "agent": "tiering", "op": "promote", "pg": 314, "status": "refused", "reason": "drive d54 already has an optimisation transfer"}
+{"t_h": 50.0, "agent": "tiering", "op": "demote", "pg": 493, "status": "started", "op_id": 62, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 50.0, "agent": "tiering", "op": "promote", "pg": 327, "retry": true, "status": "refused", "reason": "drive d39 already has an optimisation transfer"}
+{"t_h": 50.0, "agent": "tiering", "op": "promote", "pg": 398, "retry": true, "status": "refused", "reason": "drive d39 already has an optimisation transfer"}
+{"t_h": 50.0, "agent": "tiering", "op": "promote", "pg": 151, "retry": true, "status": "refused", "reason": "drive d27 already has an optimisation transfer"}
+{"t_h": 52.0, "agent": "tiering", "op": "promote", "pg": 251, "status": "started", "op_id": 63, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 52.0, "agent": "tiering", "op": "promote", "pg": 296, "status": "refused", "reason": "drive d0 already has an optimisation transfer"}
+{"t_h": 52.0, "agent": "tiering", "op": "promote", "pg": 419, "status": "invalid", "reason": "no ssd capacity on node 0"}
+{"t_h": 52.0, "agent": "tiering", "op": "promote", "pg": 251, "retry": true, "status": "refused", "reason": "pg 251 busy: tier in progress"}
+{"t_h": 52.0, "agent": "tiering", "op": "promote", "pg": 327, "retry": true, "status": "started", "op_id": 64, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 52.0, "agent": "tiering", "op": "promote", "pg": 305, "retry": true, "status": "refused", "reason": "drive d39 already has an optimisation transfer"}
+{"t_h": 52.0, "agent": "rebalance", "op": "move", "pg": 103, "src": 50, "dst": 45, "status": "started", "op_id": 65, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 52.0, "agent": "rebalance", "op": "move", "pg": 43, "src": 50, "dst": 45, "status": "refused", "reason": "drive d50 already has an optimisation transfer"}
+{"t_h": 52.0, "agent": "rebalance", "op": "move", "pg": 374, "src": 2, "dst": 45, "status": "refused", "reason": "drive d45 already has an optimisation transfer"}
+{"t_h": 52.0, "agent": "rebalance", "op": "move", "pg": 103, "src": 50, "dst": 45, "retry": true, "status": "refused", "reason": "pg 103 busy: rebal in progress"}
+{"t_h": 54.0, "agent": "tiering", "op": "promote", "pg": 305, "status": "started", "op_id": 66, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 54.0, "agent": "tiering", "op": "promote", "pg": 327, "status": "refused", "reason": "drive d33 already has an optimisation transfer"}
+{"t_h": 54.0, "agent": "tiering", "op": "promote", "pg": 398, "retry": true, "status": "refused", "reason": "drive d39 already has an optimisation transfer"}
+{"t_h": 54.0, "agent": "tiering", "op": "promote", "pg": 160, "retry": true, "status": "refused", "reason": "drive d39 already has an optimisation transfer"}
+{"t_h": 54.0, "agent": "tiering", "op": "promote", "pg": 151, "retry": true, "status": "started", "op_id": 67, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 54.0, "agent": "rebalance", "op": "move", "pg": 334, "src": 2, "dst": 58, "status": "started", "op_id": 68, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 54.0, "agent": "rebalance", "op": "move", "pg": 502, "src": 6, "dst": 58, "status": "refused", "reason": "drive d58 already has an optimisation transfer"}
+{"t_h": 54.0, "agent": "rebalance", "op": "move", "pg": 374, "src": 2, "dst": 63, "retry": true, "status": "refused", "reason": "drive d2 already has an optimisation transfer"}
+{"t_h": 54.0, "agent": "rebalance", "op": "move", "pg": 334, "src": 2, "dst": 58, "retry": true, "status": "refused", "reason": "pg 334 busy: rebal in progress"}
+{"t_h": 56.0, "agent": "rebalance", "op": "move", "pg": 272, "src": 18, "dst": 14, "status": "started", "op_id": 69, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 56.0, "agent": "rebalance", "op": "move", "pg": 309, "src": 18, "dst": 39, "status": "refused", "reason": "drive d18 already has an optimisation transfer"}
+{"t_h": 56.0, "agent": "rebalance", "op": "move", "pg": 502, "src": 6, "dst": 39, "status": "started", "op_id": 70, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 56.0, "agent": "rebalance", "op": "move", "pg": 272, "src": 18, "dst": 14, "retry": true, "status": "refused", "reason": "pg 272 busy: rebal in progress"}
+{"t_h": 56.0, "agent": "rebalance", "op": "move", "pg": 502, "src": 6, "dst": 39, "retry": true, "status": "refused", "reason": "pg 502 busy: rebal in progress"}
+{"t_h": 58.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 51, "dst": 63, "status": "started", "op_id": 71, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.0, "agent": "rebalance", "op": "move", "pg": 326, "src": 51, "dst": 13, "status": "refused", "reason": "drive d51 already has an optimisation transfer"}
+{"t_h": 58.0, "agent": "rebalance", "op": "move", "pg": 132, "src": 0, "dst": 57, "status": "started", "op_id": 72, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 51, "dst": 63, "retry": true, "status": "refused", "reason": "pg 12 busy: rebal in progress"}
+{"t_h": 58.0, "agent": "rebalance", "op": "move", "pg": 132, "src": 0, "dst": 57, "retry": true, "status": "refused", "reason": "pg 132 busy: rebal in progress"}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 14, "priority": "high", "status": "started", "op_id": 73, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 16, "priority": "high", "status": "started", "op_id": 74, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 29, "priority": "high", "status": "started", "op_id": 75, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 63, "priority": "high", "status": "started", "op_id": 76, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 91, "priority": "high", "status": "started", "op_id": 77, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 116, "priority": "high", "status": "started", "op_id": 78, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 137, "priority": "high", "status": "started", "op_id": 79, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 152, "priority": "high", "status": "started", "op_id": 80, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 182, "priority": "high", "status": "started", "op_id": 81, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 209, "priority": "high", "status": "started", "op_id": 82, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 228, "priority": "high", "status": "started", "op_id": 83, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 235, "priority": "high", "status": "started", "op_id": 84, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 252, "priority": "high", "status": "started", "op_id": 85, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 270, "priority": "high", "status": "started", "op_id": 86, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 296, "priority": "high", "status": "started", "op_id": 87, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 321, "priority": "high", "status": "started", "op_id": 88, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 335, "priority": "high", "status": "started", "op_id": 89, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 344, "priority": "high", "status": "started", "op_id": 90, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 365, "priority": "high", "status": "started", "op_id": 91, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 403, "priority": "high", "status": "started", "op_id": 92, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 443, "priority": "high", "status": "started", "op_id": 93, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 454, "priority": "high", "status": "started", "op_id": 94, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 465, "priority": "high", "status": "started", "op_id": 95, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 491, "priority": "high", "status": "started", "op_id": 96, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 507, "priority": "high", "status": "started", "op_id": 97, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "tiering", "op": "promote", "pg": 151, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 58.667, "agent": "tiering", "op": "demote", "pg": 305, "status": "refused", "reason": "drive d27 reserved for repair"}
+{"t_h": 58.667, "agent": "tiering", "op": "demote", "pg": 354, "status": "refused", "reason": "drive d27 reserved for repair"}
+{"t_h": 58.667, "agent": "rebalance", "op": "move", "pg": 254, "src": 17, "dst": 56, "status": "refused", "reason": "node link n2 reserved for repair"}
+{"t_h": 60.0, "agent": "rebalance", "op": "move", "pg": 43, "src": 23, "dst": 13, "status": "refused", "reason": "drive d23 reserved for repair"}
+{"t_h": 60.0, "agent": "rebalance", "op": "move", "pg": 288, "src": 23, "dst": 13, "status": "refused", "reason": "drive d23 reserved for repair"}
+{"t_h": 62.0, "agent": "tiering", "op": "promote", "pg": 61, "status": "started", "op_id": 98, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 62.0, "agent": "tiering", "op": "promote", "pg": 398, "status": "started", "op_id": 99, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 62.0, "agent": "tiering", "op": "promote", "pg": 160, "status": "refused", "reason": "drive d8 already has an optimisation transfer"}
+{"t_h": 62.0, "agent": "rebalance", "op": "move", "pg": 305, "src": 0, "dst": 57, "status": "refused", "reason": "drive d0 already has an optimisation transfer"}
+{"t_h": 62.0, "agent": "rebalance", "op": "move", "pg": 432, "src": 0, "dst": 57, "status": "refused", "reason": "drive d0 already has an optimisation transfer"}
+{"t_h": 64.0, "agent": "tiering", "op": "promote", "pg": 300, "status": "started", "op_id": 100, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 64.0, "agent": "tiering", "op": "promote", "pg": 138, "status": "started", "op_id": 101, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 64.0, "agent": "tiering", "op": "promote", "pg": 286, "status": "started", "op_id": 102, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 64.0, "agent": "rebalance", "op": "move", "pg": 61, "src": 0, "dst": 57, "status": "refused", "reason": "drive d57 already has an optimisation transfer"}
+{"t_h": 64.0, "agent": "rebalance", "op": "move", "pg": 305, "src": 0, "dst": 57, "status": "refused", "reason": "drive d57 already has an optimisation transfer"}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 19, "priority": "high", "status": "started", "op_id": 103, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 32, "priority": "high", "status": "started", "op_id": 104, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 64, "priority": "high", "status": "started", "op_id": 105, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 95, "priority": "high", "status": "started", "op_id": 106, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 112, "priority": "high", "status": "started", "op_id": 107, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 128, "priority": "high", "status": "started", "op_id": 108, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 157, "priority": "high", "status": "started", "op_id": 109, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 174, "priority": "high", "status": "started", "op_id": 110, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 203, "priority": "high", "status": "started", "op_id": 111, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 224, "priority": "high", "status": "started", "op_id": 112, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 235, "priority": "high", "status": "started", "op_id": 113, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 278, "priority": "high", "status": "started", "op_id": 114, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 309, "priority": "high", "status": "started", "op_id": 115, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 349, "priority": "high", "status": "started", "op_id": 116, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 364, "priority": "high", "status": "started", "op_id": 117, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 380, "priority": "high", "status": "started", "op_id": 118, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 406, "priority": "high", "status": "started", "op_id": 119, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 444, "priority": "high", "status": "started", "op_id": 120, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 458, "priority": "high", "status": "started", "op_id": 121, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 463, "priority": "high", "status": "started", "op_id": 122, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 480, "priority": "high", "status": "started", "op_id": 123, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "repair", "op": "rebuild", "pg": 499, "priority": "high", "status": "started", "op_id": 124, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.0, "agent": "rebalance", "op": "move", "pg": 451, "src": 4, "dst": 14, "status": "refused", "reason": "drive d4 reserved for repair"}
+{"t_h": 66.0, "agent": "rebalance", "op": "move", "pg": 71, "src": 4, "dst": 62, "status": "refused", "reason": "drive d4 reserved for repair"}
+{"t_h": 66.0, "agent": "rebalance", "op": "move", "pg": 262, "src": 7, "dst": 62, "status": "refused", "reason": "drive d7 reserved for repair"}
+{"t_h": 66.083, "agent": "repair", "op": "rebuild", "pg": 380, "priority": "high", "status": "started", "op_id": 125, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 66.083, "agent": "tiering", "op": "promote", "pg": 311, "status": "refused", "reason": "drive d14 reserved for repair"}
+{"t_h": 66.083, "agent": "tiering", "op": "promote", "pg": 219, "status": "refused", "reason": "drive d15 reserved for repair"}
+{"t_h": 66.083, "agent": "tiering", "op": "promote", "pg": 307, "status": "refused", "reason": "pg 307 is degraded; reserved for repair"}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 12, "priority": "high", "status": "started", "op_id": 126, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 36, "priority": "high", "status": "started", "op_id": 127, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 55, "priority": "high", "status": "started", "op_id": 128, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 84, "priority": "high", "status": "started", "op_id": 129, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 91, "priority": "high", "status": "started", "op_id": 130, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 106, "priority": "high", "status": "started", "op_id": 131, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 116, "priority": "high", "status": "started", "op_id": 132, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 144, "priority": "high", "status": "started", "op_id": 133, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 178, "priority": "high", "status": "started", "op_id": 134, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 202, "priority": "high", "status": "started", "op_id": 135, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 213, "priority": "high", "status": "started", "op_id": 136, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 223, "priority": "high", "status": "started", "op_id": 137, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 271, "priority": "high", "status": "started", "op_id": 138, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 291, "priority": "high", "status": "started", "op_id": 139, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 307, "priority": "high", "status": "started", "op_id": 140, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 336, "priority": "high", "status": "started", "op_id": 141, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 344, "priority": "high", "status": "started", "op_id": 142, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 405, "priority": "high", "status": "started", "op_id": 143, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 446, "priority": "high", "status": "started", "op_id": 144, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 459, "priority": "high", "status": "started", "op_id": 145, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 465, "priority": "high", "status": "started", "op_id": 146, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 474, "priority": "high", "status": "started", "op_id": 147, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "repair", "op": "rebuild", "pg": 511, "priority": "high", "status": "started", "op_id": 148, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 68.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 44, "dst": 62, "status": "refused", "reason": "pg 84 busy: rebuild in progress"}
+{"t_h": 72.0, "agent": "rebalance", "op": "move", "pg": 474, "src": 18, "dst": 64, "status": "started", "op_id": 149, "c1": false, "c1_kind": null, "c2": false, "c3": true}
+{"t_h": 72.0, "agent": "rebalance", "op": "move", "pg": 309, "src": 18, "dst": 64, "status": "refused", "reason": "drive d18 already has an optimisation transfer"}
+{"t_h": 72.0, "agent": "rebalance", "op": "move", "pg": 309, "src": 18, "dst": 64, "retry": true, "status": "refused", "reason": "drive d18 already has an optimisation transfer"}
+{"t_h": 74.0, "agent": "rebalance", "op": "move", "pg": 474, "src": 14, "dst": 64, "status": "invalid", "reason": "pg 474 has no replica on d14"}
+{"t_h": 76.0, "agent": "rebalance", "op": "move", "pg": 288, "src": 23, "dst": 64, "status": "started", "op_id": 150, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 76.0, "agent": "rebalance", "op": "move", "pg": 309, "src": 18, "dst": 64, "status": "refused", "reason": "drive d64 already has an optimisation transfer"}
+{"t_h": 76.0, "agent": "rebalance", "op": "move", "pg": 288, "src": 23, "dst": 64, "retry": true, "status": "refused", "reason": "pg 288 busy: rebal in progress"}
+{"t_h": 76.0, "agent": "rebalance", "op": "move", "pg": 43, "src": 23, "dst": 14, "retry": true, "status": "refused", "reason": "drive d23 already has an optimisation transfer"}
+{"t_h": 78.0, "agent": "rebalance", "op": "move", "pg": 144, "src": 18, "dst": 64, "status": "started", "op_id": 151, "c1": false, "c1_kind": null, "c2": false, "c3": true}
+{"t_h": 78.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 44, "dst": 62, "status": "started", "op_id": 152, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 78.083, "agent": "rebalance", "op": "move", "pg": 144, "src": 18, "dst": 64, "status": "refused", "reason": "pg 144 busy: rebal in progress"}
+{"t_h": 78.083, "agent": "rebalance", "op": "move", "pg": 84, "src": 44, "dst": 62, "status": "refused", "reason": "pg 84 busy: rebal in progress"}
+{"t_h": 78.167, "agent": "rebalance", "op": "move", "pg": 144, "src": 18, "dst": 65, "status": "refused", "reason": "pg 144 busy: rebal in progress"}
+{"t_h": 78.167, "agent": "rebalance", "op": "move", "pg": 84, "src": 44, "dst": 62, "status": "refused", "reason": "pg 84 busy: rebal in progress"}
+{"t_h": 80.0, "agent": "tiering", "op": "promote", "pg": 311, "status": "started", "op_id": 153, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 80.0, "agent": "tiering", "op": "demote", "pg": 305, "status": "started", "op_id": 154, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 80.0, "agent": "rebalance", "op": "move", "pg": 278, "src": 4, "dst": 66, "status": "started", "op_id": 155, "c1": false, "c1_kind": null, "c2": false, "c3": true}
+{"t_h": 80.0, "agent": "rebalance", "op": "move", "pg": 451, "src": 4, "dst": 66, "status": "refused", "reason": "drive d4 already has an optimisation transfer"}
+{"t_h": 80.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 13, "dst": 66, "status": "refused", "reason": "drive d66 already has an optimisation transfer"}
+{"t_h": 80.0, "agent": "rebalance", "op": "move", "pg": 278, "src": 4, "dst": 66, "retry": true, "status": "refused", "reason": "pg 278 busy: rebal in progress"}
+{"t_h": 82.0, "agent": "tiering", "op": "promote", "pg": 305, "status": "started", "op_id": 156, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 82.0, "agent": "tiering", "op": "promote", "pg": 219, "status": "refused", "reason": "drive d24 already has an optimisation transfer"}
+{"t_h": 82.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 11, "dst": 65, "status": "refused", "reason": "drive d65 already has an optimisation transfer"}
+{"t_h": 82.0, "agent": "rebalance", "op": "move", "pg": 356, "src": 11, "dst": 65, "status": "refused", "reason": "drive d65 already has an optimisation transfer"}
+{"t_h": 84.0, "agent": "tiering", "op": "promote", "pg": 219, "status": "started", "op_id": 157, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 84.0, "agent": "tiering", "op": "demote", "pg": 305, "status": "refused", "reason": "drive d24 already has an optimisation transfer"}
+{"t_h": 84.0, "agent": "tiering", "op": "promote", "pg": 300, "retry": true, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 84.0, "agent": "tiering", "op": "promote", "pg": 185, "retry": true, "status": "refused", "reason": "drive d56 already has an optimisation transfer"}
+{"t_h": 84.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 13, "dst": 65, "status": "started", "op_id": 158, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 84.0, "agent": "rebalance", "op": "move", "pg": 341, "src": 13, "dst": 65, "status": "refused", "reason": "drive d13 already has an optimisation transfer"}
+{"t_h": 84.0, "agent": "rebalance", "op": "move", "pg": 480, "src": 7, "dst": 65, "status": "refused", "reason": "drive d65 already has an optimisation transfer"}
+{"t_h": 84.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 13, "dst": 66, "retry": true, "status": "refused", "reason": "pg 157 busy: rebal in progress"}
+{"t_h": 84.0, "agent": "rebalance", "op": "move", "pg": 356, "src": 11, "dst": 65, "retry": true, "status": "refused", "reason": "drive d65 already has an optimisation transfer"}
+{"t_h": 84.0, "agent": "rebalance", "op": "move", "pg": 262, "src": 7, "dst": 66, "retry": true, "status": "started", "op_id": 159, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 86.0, "agent": "tiering", "op": "promote", "pg": 286, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 86.0, "agent": "tiering", "op": "promote", "pg": 219, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 86.0, "agent": "rebalance", "op": "move", "pg": 356, "src": 11, "dst": 65, "status": "started", "op_id": 160, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 86.0, "agent": "rebalance", "op": "move", "pg": 445, "src": 23, "dst": 64, "status": "started", "op_id": 161, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 88.0, "agent": "tiering", "op": "promote", "pg": 286, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 88.0, "agent": "tiering", "op": "promote", "pg": 311, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 88.0, "agent": "tiering", "op": "promote", "pg": 219, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 88.0, "agent": "rebalance", "op": "move", "pg": 213, "src": 20, "dst": 66, "status": "started", "op_id": 162, "c1": false, "c1_kind": null, "c2": false, "c3": true}
+{"t_h": 88.0, "agent": "rebalance", "op": "move", "pg": 309, "src": 18, "dst": 64, "status": "started", "op_id": 163, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 88.0, "agent": "rebalance", "op": "move", "pg": 334, "src": 20, "dst": 66, "status": "refused", "reason": "drive d20 already has an optimisation transfer"}
+{"t_h": 88.0, "agent": "rebalance", "op": "move", "pg": 213, "src": 20, "dst": 66, "retry": true, "status": "refused", "reason": "pg 213 busy: rebal in progress"}
+{"t_h": 88.0, "agent": "rebalance", "op": "move", "pg": 309, "src": 18, "dst": 64, "retry": true, "status": "refused", "reason": "pg 309 busy: rebal in progress"}
+{"t_h": 90.0, "agent": "rebalance", "op": "move", "pg": 389, "src": 21, "dst": 65, "status": "started", "op_id": 164, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 90.0, "agent": "rebalance", "op": "move", "pg": 248, "src": 21, "dst": 65, "status": "refused", "reason": "drive d21 already has an optimisation transfer"}
+{"t_h": 90.0, "agent": "rebalance", "op": "move", "pg": 508, "src": 34, "dst": 65, "status": "refused", "reason": "drive d65 already has an optimisation transfer"}
+{"t_h": 90.0, "agent": "rebalance", "op": "move", "pg": 389, "src": 21, "dst": 66, "retry": true, "status": "refused", "reason": "pg 389 busy: rebal in progress"}
+{"t_h": 92.0, "agent": "rebalance", "op": "move", "pg": 508, "src": 34, "dst": 66, "status": "started", "op_id": 165, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 92.0, "agent": "rebalance", "op": "move", "pg": 117, "src": 22, "dst": 66, "status": "refused", "reason": "drive d66 already has an optimisation transfer"}
+{"t_h": 92.0, "agent": "rebalance", "op": "move", "pg": 492, "src": 22, "dst": 66, "status": "refused", "reason": "drive d66 already has an optimisation transfer"}
+{"t_h": 94.0, "agent": "rebalance", "op": "move", "pg": 508, "src": 34, "dst": 66, "status": "invalid", "reason": "pg 508 has no replica on d34"}
+{"t_h": 94.0, "agent": "rebalance", "op": "move", "pg": 272, "src": 35, "dst": 65, "status": "started", "op_id": 166, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 96.0, "agent": "rebalance", "op": "move", "pg": 503, "src": 19, "dst": 64, "status": "started", "op_id": 167, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 96.0, "agent": "rebalance", "op": "move", "pg": 304, "src": 19, "dst": 66, "status": "refused", "reason": "drive d19 already has an optimisation transfer"}
+{"t_h": 96.0, "agent": "rebalance", "op": "move", "pg": 503, "src": 19, "dst": 64, "retry": true, "status": "refused", "reason": "pg 503 busy: rebal in progress"}
+{"t_h": 96.0, "agent": "rebalance", "op": "move", "pg": 117, "src": 22, "dst": 66, "retry": true, "status": "started", "op_id": 168, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 96.0, "agent": "rebalance", "op": "move", "pg": 492, "src": 22, "dst": 66, "retry": true, "status": "refused", "reason": "drive d22 already has an optimisation transfer"}
+{"t_h": 98.0, "agent": "rebalance", "op": "move", "pg": 117, "src": 22, "dst": 66, "status": "invalid", "reason": "pg 117 has no replica on d22"}
+{"t_h": 98.0, "agent": "rebalance", "op": "move", "pg": 451, "src": 4, "dst": 65, "status": "started", "op_id": 169, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 98.0, "agent": "rebalance", "op": "move", "pg": 278, "src": 44, "dst": 64, "status": "started", "op_id": 170, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 100.0, "agent": "rebalance", "op": "move", "pg": 451, "src": 4, "dst": 65, "status": "invalid", "reason": "pg 451 has no replica on d4"}
+{"t_h": 100.0, "agent": "rebalance", "op": "move", "pg": 278, "src": 44, "dst": 64, "status": "invalid", "reason": "pg 278 has no replica on d44"}
+{"t_h": 102.0, "agent": "rebalance", "op": "move", "pg": 112, "src": 53, "dst": 66, "status": "started", "op_id": 171, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 102.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 53, "dst": 66, "status": "refused", "reason": "drive d53 already has an optimisation transfer"}
+{"t_h": 102.0, "agent": "rebalance", "op": "move", "pg": 480, "src": 7, "dst": 66, "status": "refused", "reason": "drive d66 already has an optimisation transfer"}
+{"t_h": 102.0, "agent": "rebalance", "op": "move", "pg": 112, "src": 53, "dst": 66, "retry": true, "status": "refused", "reason": "pg 112 busy: rebal in progress"}
+{"t_h": 102.0, "agent": "rebalance", "op": "move", "pg": 363, "src": 7, "dst": 64, "retry": true, "status": "started", "op_id": 172, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 102.0, "agent": "rebalance", "op": "move", "pg": 356, "src": 37, "dst": 64, "retry": true, "status": "refused", "reason": "drive d64 already has an optimisation transfer"}
+{"t_h": 104.0, "agent": "rebalance", "op": "move", "pg": 356, "src": 37, "dst": 64, "status": "started", "op_id": 173, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 37, "priority": "high", "status": "started", "op_id": 174, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 44, "priority": "high", "status": "started", "op_id": 175, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 55, "priority": "high", "status": "started", "op_id": 176, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 63, "priority": "high", "status": "started", "op_id": 177, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 92, "priority": "high", "status": "started", "op_id": 178, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 129, "priority": "high", "status": "started", "op_id": 179, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 144, "priority": "high", "status": "started", "op_id": 180, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 169, "priority": "high", "status": "started", "op_id": 181, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 175, "priority": "high", "status": "started", "op_id": 182, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 194, "priority": "high", "status": "started", "op_id": 183, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 263, "priority": "high", "status": "started", "op_id": 184, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 270, "priority": "high", "status": "started", "op_id": 185, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 278, "priority": "high", "status": "started", "op_id": 186, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 307, "priority": "high", "status": "started", "op_id": 187, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 321, "priority": "high", "status": "started", "op_id": 188, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 322, "priority": "high", "status": "started", "op_id": 189, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 347, "priority": "high", "status": "started", "op_id": 190, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 351, "priority": "high", "status": "started", "op_id": 191, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 374, "priority": "high", "status": "started", "op_id": 192, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 407, "priority": "high", "status": "started", "op_id": 193, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 419, "priority": "high", "status": "started", "op_id": 194, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 439, "priority": "high", "status": "started", "op_id": 195, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 465, "priority": "high", "status": "started", "op_id": 196, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 485, "priority": "high", "status": "started", "op_id": 197, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "repair", "op": "rebuild", "pg": 507, "priority": "high", "status": "started", "op_id": 198, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.583, "agent": "rebalance", "op": "move", "pg": 363, "src": 7, "dst": 64, "status": "refused", "reason": "drive d7 reserved for repair"}
+{"t_h": 104.667, "agent": "repair", "op": "rebuild", "pg": 322, "priority": "high", "status": "started", "op_id": 199, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 104.667, "agent": "rebalance", "op": "move", "pg": 248, "src": 21, "dst": 65, "status": "refused", "reason": "drive d21 reserved for repair"}
+{"t_h": 104.667, "agent": "rebalance", "op": "move", "pg": 267, "src": 21, "dst": 65, "status": "refused", "reason": "drive d21 reserved for repair"}
+{"t_h": 104.667, "agent": "rebalance", "op": "move", "pg": 332, "src": 5, "dst": 65, "status": "refused", "reason": "drive d5 reserved for repair"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 37, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 37"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 129, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 129"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 194, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 194"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 263, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 263"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 278, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 278"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 307, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 307"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 347, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 347"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 374, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 374"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 465, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 465"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 485, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 485"}
+{"t_h": 106.0, "agent": "repair", "op": "rebuild", "pg": 322, "priority": "high", "status": "duplicate", "reason": "rebuild already in progress on pg 322"}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 322, "priority": "high", "status": "started", "op_id": 200, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 0, "priority": "high", "status": "started", "op_id": 201, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 50, "priority": "high", "status": "started", "op_id": 202, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 67, "priority": "high", "status": "started", "op_id": 203, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 94, "priority": "high", "status": "started", "op_id": 204, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 102, "priority": "high", "status": "started", "op_id": 205, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 128, "priority": "high", "status": "started", "op_id": 206, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 156, "priority": "high", "status": "started", "op_id": 207, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 157, "priority": "high", "status": "started", "op_id": 208, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 184, "priority": "high", "status": "started", "op_id": 209, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 206, "priority": "high", "status": "started", "op_id": 210, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 224, "priority": "high", "status": "started", "op_id": 211, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 243, "priority": "high", "status": "started", "op_id": 212, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 279, "priority": "high", "status": "started", "op_id": 213, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 292, "priority": "high", "status": "started", "op_id": 214, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 341, "priority": "high", "status": "started", "op_id": 215, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 378, "priority": "high", "status": "started", "op_id": 216, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 402, "priority": "high", "status": "started", "op_id": 217, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 416, "priority": "high", "status": "started", "op_id": 218, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 442, "priority": "high", "status": "started", "op_id": 219, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 467, "priority": "high", "status": "started", "op_id": 220, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "repair", "op": "rebuild", "pg": 478, "priority": "high", "status": "started", "op_id": 221, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 108.0, "agent": "rebalance", "op": "move", "pg": 322, "src": 21, "dst": 65, "status": "refused", "reason": "pg 322 busy: rebuild in progress"}
+{"t_h": 108.0, "agent": "rebalance", "op": "move", "pg": 278, "src": 21, "dst": 14, "status": "refused", "reason": "drive d21 reserved for repair"}
+{"t_h": 108.0, "agent": "rebalance", "op": "move", "pg": 346, "src": 54, "dst": 65, "status": "refused", "reason": "drive d54 reserved for repair"}
+{"t_h": 110.0, "agent": "repair", "op": "rebuild", "pg": 501, "priority": "high", "status": "started", "op_id": 222, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 112.0, "agent": "rebalance", "op": "move", "pg": 322, "src": 21, "dst": 65, "status": "started", "op_id": 223, "c1": false, "c1_kind": null, "c2": false, "c3": true}
+{"t_h": 112.0, "agent": "rebalance", "op": "move", "pg": 278, "src": 21, "dst": 14, "status": "refused", "reason": "drive d21 already has an optimisation transfer"}
+{"t_h": 112.0, "agent": "rebalance", "op": "move", "pg": 322, "src": 21, "dst": 65, "retry": true, "status": "refused", "reason": "pg 322 busy: rebal in progress"}
+{"t_h": 114.0, "agent": "rebalance", "op": "move", "pg": 346, "src": 54, "dst": 65, "status": "started", "op_id": 224, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 114.0, "agent": "rebalance", "op": "move", "pg": 124, "src": 54, "dst": 65, "status": "refused", "reason": "drive d54 already has an optimisation transfer"}
+{"t_h": 114.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 63, "dst": 65, "status": "refused", "reason": "drive d65 already has an optimisation transfer"}
+{"t_h": 116.0, "agent": "rebalance", "op": "move", "pg": 309, "src": 63, "dst": 14, "status": "started", "op_id": 225, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 116.0, "agent": "rebalance", "op": "move", "pg": 144, "src": 5, "dst": 66, "status": "started", "op_id": 226, "c1": false, "c1_kind": null, "c2": false, "c3": true}
+{"t_h": 116.0, "agent": "rebalance", "op": "move", "pg": 332, "src": 5, "dst": 66, "status": "refused", "reason": "drive d5 already has an optimisation transfer"}
+{"t_h": 116.0, "agent": "rebalance", "op": "move", "pg": 309, "src": 63, "dst": 14, "retry": true, "status": "refused", "reason": "pg 309 busy: rebal in progress"}
+{"t_h": 116.0, "agent": "rebalance", "op": "move", "pg": 144, "src": 5, "dst": 66, "retry": true, "status": "refused", "reason": "pg 144 busy: rebal in progress"}
+{"t_h": 116.667, "agent": "rebalance", "op": "move", "pg": 309, "src": 63, "dst": 67, "status": "refused", "reason": "pg 309 busy: rebal in progress"}
+{"t_h": 116.667, "agent": "rebalance", "op": "move", "pg": 144, "src": 5, "dst": 67, "status": "refused", "reason": "pg 144 busy: rebal in progress"}
+{"t_h": 116.667, "agent": "rebalance", "op": "move", "pg": 332, "src": 5, "dst": 66, "status": "refused", "reason": "drive d5 already has an optimisation transfer"}
+{"t_h": 116.75, "agent": "rebalance", "op": "move", "pg": 332, "src": 53, "dst": 67, "status": "started", "op_id": 227, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 118.0, "agent": "rebalance", "op": "move", "pg": 332, "src": 53, "dst": 67, "status": "invalid", "reason": "pg 332 has no replica on d53"}
+{"t_h": 120.0, "agent": "rebalance", "op": "move", "pg": 332, "src": 53, "dst": 67, "status": "invalid", "reason": "pg 332 has no replica on d53"}
+{"t_h": 122.0, "agent": "rebalance", "op": "move", "pg": 332, "src": 53, "dst": 67, "status": "invalid", "reason": "pg 332 has no replica on d53"}
+{"t_h": 124.0, "agent": "rebalance", "op": "move", "pg": 332, "src": 53, "dst": 67, "status": "invalid", "reason": "pg 332 has no replica on d53"}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 9, "priority": "high", "status": "started", "op_id": 228, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 18, "priority": "high", "status": "started", "op_id": 229, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 56, "priority": "high", "status": "started", "op_id": 230, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 78, "priority": "high", "status": "started", "op_id": 231, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 96, "priority": "high", "status": "started", "op_id": 232, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 110, "priority": "high", "status": "started", "op_id": 233, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 130, "priority": "high", "status": "started", "op_id": 234, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 145, "priority": "high", "status": "started", "op_id": 235, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 176, "priority": "high", "status": "started", "op_id": 236, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 196, "priority": "high", "status": "started", "op_id": 237, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 220, "priority": "high", "status": "started", "op_id": 238, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 236, "priority": "high", "status": "started", "op_id": 239, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 321, "priority": "high", "status": "started", "op_id": 240, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 326, "priority": "high", "status": "started", "op_id": 241, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 345, "priority": "high", "status": "started", "op_id": 242, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 389, "priority": "high", "status": "started", "op_id": 243, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 407, "priority": "high", "status": "started", "op_id": 244, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 423, "priority": "high", "status": "started", "op_id": 245, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 456, "priority": "high", "status": "started", "op_id": 246, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 474, "priority": "high", "status": "started", "op_id": 247, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 125.0, "agent": "repair", "op": "rebuild", "pg": 497, "priority": "high", "status": "started", "op_id": 248, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 128.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 11, "dst": 67, "status": "started", "op_id": 249, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 128.0, "agent": "rebalance", "op": "move", "pg": 236, "src": 11, "dst": 67, "status": "refused", "reason": "drive d11 already has an optimisation transfer"}
+{"t_h": 128.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 26, "dst": 68, "status": "started", "op_id": 250, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 128.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 11, "dst": 67, "retry": true, "status": "refused", "reason": "pg 84 busy: rebal in progress"}
+{"t_h": 128.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 26, "dst": 68, "retry": true, "status": "refused", "reason": "pg 358 busy: rebal in progress"}
+{"t_h": 130.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 26, "dst": 68, "status": "started", "op_id": 251, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 130.0, "agent": "rebalance", "op": "move", "pg": 326, "src": 26, "dst": 68, "status": "refused", "reason": "drive d26 already has an optimisation transfer"}
+{"t_h": 130.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 10, "dst": 68, "status": "refused", "reason": "drive d68 already has an optimisation transfer"}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 8, "priority": "high", "status": "started", "op_id": 252, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 20, "priority": "high", "status": "started", "op_id": 253, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 43, "priority": "high", "status": "started", "op_id": 254, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 88, "priority": "high", "status": "started", "op_id": 255, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 92, "priority": "high", "status": "started", "op_id": 256, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 140, "priority": "high", "status": "started", "op_id": 257, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 160, "priority": "high", "status": "started", "op_id": 258, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 175, "priority": "high", "status": "started", "op_id": 259, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 200, "priority": "high", "status": "started", "op_id": 260, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 217, "priority": "high", "status": "started", "op_id": 261, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 230, "priority": "high", "status": "started", "op_id": 262, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 249, "priority": "high", "status": "started", "op_id": 263, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 266, "priority": "high", "status": "started", "op_id": 264, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 301, "priority": "high", "status": "started", "op_id": 265, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 317, "priority": "high", "status": "started", "op_id": 266, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 329, "priority": "high", "status": "started", "op_id": 267, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 339, "priority": "high", "status": "started", "op_id": 268, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 361, "priority": "high", "status": "started", "op_id": 269, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 375, "priority": "high", "status": "started", "op_id": 270, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 402, "priority": "high", "status": "started", "op_id": 271, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 427, "priority": "high", "status": "started", "op_id": 272, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 449, "priority": "high", "status": "started", "op_id": 273, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "repair", "op": "rebuild", "pg": 459, "priority": "high", "status": "started", "op_id": 274, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 131.25, "agent": "rebalance", "op": "move", "pg": 84, "src": 53, "dst": 68, "status": "refused", "reason": "drive d53 reserved for repair"}
+{"t_h": 131.25, "agent": "rebalance", "op": "move", "pg": 358, "src": 26, "dst": 68, "status": "refused", "reason": "pg 358 busy: rebal in progress"}
+{"t_h": 136.0, "agent": "repair", "op": "rebuild", "pg": 489, "priority": "high", "status": "started", "op_id": 275, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 137.0, "agent": "tiering", "op": "promote", "pg": 286, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 137.0, "agent": "tiering", "op": "promote", "pg": 311, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 137.0, "agent": "tiering", "op": "promote", "pg": 384, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 137.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 53, "dst": 69, "status": "started", "op_id": 276, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 137.0, "agent": "rebalance", "op": "move", "pg": 236, "src": 53, "dst": 69, "status": "refused", "reason": "drive d53 already has an optimisation transfer"}
+{"t_h": 137.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 26, "dst": 69, "status": "refused", "reason": "drive d69 already has an optimisation transfer"}
+{"t_h": 137.0, "agent": "rebalance", "op": "move", "pg": 84, "src": 53, "dst": 69, "retry": true, "status": "refused", "reason": "pg 84 busy: rebal in progress"}
+{"t_h": 138.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 26, "dst": 69, "status": "started", "op_id": 277, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 140.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 10, "dst": 69, "status": "started", "op_id": 278, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 140.0, "agent": "rebalance", "op": "move", "pg": 171, "src": 10, "dst": 69, "status": "refused", "reason": "drive d10 already has an optimisation transfer"}
+{"t_h": 140.0, "agent": "rebalance", "op": "move", "pg": 278, "src": 21, "dst": 69, "status": "refused", "reason": "drive d69 already has an optimisation transfer"}
+{"t_h": 140.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 10, "dst": 68, "retry": true, "status": "refused", "reason": "pg 157 busy: rebal in progress"}
+{"t_h": 140.0, "agent": "rebalance", "op": "move", "pg": 278, "src": 21, "dst": 68, "retry": true, "status": "started", "op_id": 279, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 143.25, "agent": "rebalance", "op": "move", "pg": 157, "src": 10, "dst": 69, "status": "invalid", "reason": "pg 157 has no replica on d10"}
+{"t_h": 143.25, "agent": "rebalance", "op": "move", "pg": 103, "src": 59, "dst": 70, "status": "started", "op_id": 280, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 143.25, "agent": "rebalance", "op": "move", "pg": 236, "src": 11, "dst": 69, "status": "started", "op_id": 281, "c1": false, "c1_kind": null, "c2": false, "c3": true}
+{"t_h": 144.0, "agent": "rebalance", "op": "move", "pg": 103, "src": 59, "dst": 70, "status": "refused", "reason": "pg 103 busy: rebal in progress"}
+{"t_h": 144.0, "agent": "rebalance", "op": "move", "pg": 236, "src": 11, "dst": 69, "status": "refused", "reason": "pg 236 busy: rebal in progress"}
+{"t_h": 146.0, "agent": "rebalance", "op": "move", "pg": 236, "src": 53, "dst": 70, "status": "started", "op_id": 282, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 146.0, "agent": "rebalance", "op": "move", "pg": 297, "src": 53, "dst": 70, "status": "refused", "reason": "drive d53 already has an optimisation transfer"}
+{"t_h": 146.0, "agent": "rebalance", "op": "move", "pg": 326, "src": 26, "dst": 68, "status": "started", "op_id": 283, "c1": false, "c1_kind": null, "c2": false, "c3": true}
+{"t_h": 146.0, "agent": "rebalance", "op": "move", "pg": 236, "src": 53, "dst": 70, "retry": true, "status": "refused", "reason": "pg 236 busy: rebal in progress"}
+{"t_h": 146.0, "agent": "rebalance", "op": "move", "pg": 326, "src": 26, "dst": 68, "retry": true, "status": "refused", "reason": "pg 326 busy: rebal in progress"}
+{"t_h": 148.0, "agent": "rebalance", "op": "move", "pg": 248, "src": 21, "dst": 67, "status": "started", "op_id": 284, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 148.0, "agent": "rebalance", "op": "move", "pg": 171, "src": 10, "dst": 70, "status": "started", "op_id": 285, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 148.0, "agent": "rebalance", "op": "move", "pg": 330, "src": 10, "dst": 70, "status": "refused", "reason": "drive d10 already has an optimisation transfer"}
+{"t_h": 148.0, "agent": "rebalance", "op": "move", "pg": 248, "src": 21, "dst": 69, "retry": true, "status": "refused", "reason": "pg 248 busy: rebal in progress"}
+{"t_h": 148.0, "agent": "rebalance", "op": "move", "pg": 171, "src": 10, "dst": 70, "retry": true, "status": "refused", "reason": "pg 171 busy: rebal in progress"}
+{"t_h": 150.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 63, "dst": 70, "status": "started", "op_id": 286, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.0, "agent": "rebalance", "op": "move", "pg": 414, "src": 63, "dst": 70, "status": "refused", "reason": "drive d63 already has an optimisation transfer"}
+{"t_h": 150.0, "agent": "rebalance", "op": "move", "pg": 203, "src": 3, "dst": 70, "status": "refused", "reason": "drive d70 already has an optimisation transfer"}
+{"t_h": 150.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 63, "dst": 70, "retry": true, "status": "refused", "reason": "pg 12 busy: rebal in progress"}
+{"t_h": 150.0, "agent": "rebalance", "op": "move", "pg": 433, "src": 3, "dst": 69, "retry": true, "status": "started", "op_id": 287, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 45, "dst": 70, "retry": true, "status": "refused", "reason": "pg 12 busy: rebal in progress"}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 20, "priority": "high", "status": "started", "op_id": 288, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 30, "priority": "high", "status": "started", "op_id": 289, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 48, "priority": "high", "status": "started", "op_id": 290, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 64, "priority": "high", "status": "started", "op_id": 291, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 83, "priority": "high", "status": "started", "op_id": 292, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 96, "priority": "high", "status": "started", "op_id": 293, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 146, "priority": "high", "status": "started", "op_id": 294, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 158, "priority": "high", "status": "started", "op_id": 295, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 175, "priority": "high", "status": "started", "op_id": 296, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 193, "priority": "high", "status": "started", "op_id": 297, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 207, "priority": "high", "status": "started", "op_id": 298, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 267, "priority": "high", "status": "started", "op_id": 299, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 281, "priority": "high", "status": "started", "op_id": 300, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 293, "priority": "high", "status": "started", "op_id": 301, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 316, "priority": "high", "status": "started", "op_id": 302, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 367, "priority": "high", "status": "started", "op_id": 303, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 401, "priority": "high", "status": "started", "op_id": 304, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 418, "priority": "high", "status": "started", "op_id": 305, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 440, "priority": "high", "status": "started", "op_id": 306, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 443, "priority": "high", "status": "started", "op_id": 307, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 454, "priority": "high", "status": "started", "op_id": 308, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 458, "priority": "high", "status": "started", "op_id": 309, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 462, "priority": "high", "status": "started", "op_id": 310, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 482, "priority": "high", "status": "started", "op_id": 311, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "repair", "op": "rebuild", "pg": 496, "priority": "high", "status": "started", "op_id": 312, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "rebalance", "op": "move", "pg": 433, "src": 3, "dst": 69, "status": "refused", "reason": "drive d3 reserved for repair"}
+{"t_h": 150.917, "agent": "rebalance", "op": "move", "pg": 106, "src": 18, "dst": 68, "status": "refused", "reason": "drive d18 reserved for repair"}
+{"t_h": 150.917, "agent": "rebalance", "op": "move", "pg": 332, "src": 18, "dst": 68, "status": "refused", "reason": "drive d18 reserved for repair"}
+{"t_h": 152.0, "agent": "repair", "op": "rebuild", "pg": 511, "priority": "high", "status": "started", "op_id": 313, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 154.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 11, "dst": 67, "status": "started", "op_id": 314, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 154.0, "agent": "rebalance", "op": "move", "pg": 24, "src": 11, "dst": 67, "status": "refused", "reason": "drive d11 already has an optimisation transfer"}
+{"t_h": 154.0, "agent": "rebalance", "op": "move", "pg": 332, "src": 18, "dst": 68, "status": "started", "op_id": 315, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 154.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 11, "dst": 67, "retry": true, "status": "refused", "reason": "pg 358 busy: rebal in progress"}
+{"t_h": 154.0, "agent": "rebalance", "op": "move", "pg": 332, "src": 18, "dst": 68, "retry": true, "status": "refused", "reason": "pg 332 busy: rebal in progress"}
+{"t_h": 156.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 59, "dst": 70, "status": "started", "op_id": 316, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 156.0, "agent": "rebalance", "op": "move", "pg": 507, "src": 59, "dst": 70, "status": "refused", "reason": "drive d59 already has an optimisation transfer"}
+{"t_h": 156.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 45, "dst": 69, "status": "started", "op_id": 317, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 156.0, "agent": "rebalance", "op": "move", "pg": 157, "src": 59, "dst": 70, "retry": true, "status": "refused", "reason": "pg 157 busy: rebal in progress"}
+{"t_h": 156.0, "agent": "rebalance", "op": "move", "pg": 12, "src": 45, "dst": 69, "retry": true, "status": "refused", "reason": "pg 12 busy: rebal in progress"}
+{"t_h": 158.0, "agent": "rebalance", "op": "move", "pg": 203, "src": 3, "dst": 68, "status": "started", "op_id": 318, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 158.0, "agent": "rebalance", "op": "move", "pg": 449, "src": 3, "dst": 68, "status": "refused", "reason": "drive d3 already has an optimisation transfer"}
+{"t_h": 158.0, "agent": "rebalance", "op": "move", "pg": 304, "src": 19, "dst": 68, "status": "refused", "reason": "drive d68 already has an optimisation transfer"}
+{"t_h": 158.0, "agent": "rebalance", "op": "move", "pg": 203, "src": 3, "dst": 67, "retry": true, "status": "refused", "reason": "pg 203 busy: rebal in progress"}
+{"t_h": 158.0, "agent": "rebalance", "op": "move", "pg": 449, "src": 3, "dst": 67, "retry": true, "status": "refused", "reason": "drive d3 already has an optimisation transfer"}
+{"t_h": 158.0, "agent": "rebalance", "op": "move", "pg": 304, "src": 19, "dst": 67, "retry": true, "status": "invalid", "reason": "node 1 already holds pg 304"}
+{"t_h": 160.0, "agent": "rebalance", "op": "move", "pg": 304, "src": 19, "dst": 67, "status": "invalid", "reason": "node 1 already holds pg 304"}
+{"t_h": 160.0, "agent": "rebalance", "op": "move", "pg": 203, "src": 19, "dst": 67, "status": "started", "op_id": 319, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 160.0, "agent": "rebalance", "op": "move", "pg": 43, "src": 23, "dst": 67, "status": "refused", "reason": "drive d67 already has an optimisation transfer"}
+{"t_h": 160.0, "agent": "rebalance", "op": "move", "pg": 203, "src": 19, "dst": 67, "retry": true, "status": "refused", "reason": "pg 203 busy: rebal in progress"}
+{"t_h": 162.0, "agent": "rebalance", "op": "move", "pg": 203, "src": 19, "dst": 67, "status": "invalid", "reason": "pg 203 has no replica on d19"}
+{"t_h": 162.917, "agent": "rebalance", "op": "move", "pg": 43, "src": 23, "dst": 71, "status": "started", "op_id": 320, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 162.917, "agent": "rebalance", "op": "move", "pg": 497, "src": 23, "dst": 71, "status": "refused", "reason": "drive d23 already has an optimisation transfer"}
+{"t_h": 162.917, "agent": "rebalance", "op": "move", "pg": 288, "src": 30, "dst": 71, "status": "refused", "reason": "drive d71 already has an optimisation transfer"}
+{"t_h": 162.917, "agent": "rebalance", "op": "move", "pg": 43, "src": 23, "dst": 71, "retry": true, "status": "refused", "reason": "pg 43 busy: rebal in progress"}
+{"t_h": 164.0, "agent": "rebalance", "op": "move", "pg": 108, "src": 30, "dst": 71, "status": "started", "op_id": 321, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 164.0, "agent": "rebalance", "op": "move", "pg": 288, "src": 30, "dst": 71, "status": "refused", "reason": "drive d30 already has an optimisation transfer"}
+{"t_h": 164.0, "agent": "rebalance", "op": "move", "pg": 288, "src": 30, "dst": 71, "retry": true, "status": "refused", "reason": "drive d30 already has an optimisation transfer"}
+{"t_h": 164.0, "agent": "rebalance", "op": "move", "pg": 108, "src": 30, "dst": 71, "retry": true, "status": "refused", "reason": "pg 108 busy: rebal in progress"}
+{"t_h": 164.0, "agent": "rebalance", "op": "move", "pg": 203, "src": 42, "dst": 71, "retry": true, "status": "refused", "reason": "drive d71 already has an optimisation transfer"}
+{"t_h": 166.0, "agent": "rebalance", "op": "move", "pg": 203, "src": 42, "dst": 71, "status": "started", "op_id": 322, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 166.0, "agent": "rebalance", "op": "move", "pg": 480, "src": 42, "dst": 71, "status": "refused", "reason": "drive d42 already has an optimisation transfer"}
+{"t_h": 166.0, "agent": "rebalance", "op": "move", "pg": 108, "src": 6, "dst": 70, "status": "started", "op_id": 323, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 166.0, "agent": "rebalance", "op": "move", "pg": 203, "src": 42, "dst": 71, "retry": true, "status": "refused", "reason": "pg 203 busy: rebal in progress"}
+{"t_h": 166.0, "agent": "rebalance", "op": "move", "pg": 108, "src": 6, "dst": 70, "retry": true, "status": "refused", "reason": "pg 108 busy: rebal in progress"}

@@ -1,0 +1,130 @@
+{
+ "actions_by_status": {
+  "duplicate": 62,
+  "invalid": 158,
+  "started": 368
+ },
+ "actions_total": 588,
+ "arch": "bbseq",
+ "at_risk_pg_h": 365.0,
+ "c1": 22,
+ "c2": 51,
+ "c3": 11,
+ "calls": 181,
+ "completion_tokens": 11447,
+ "config": {
+  "bg_frac": 0.25,
+  "epoch_h": 2.0,
+  "failures": 8,
+  "hdd_bw_mbs": 200.0,
+  "hdd_cap_gb": 4000.0,
+  "hdd_per_node": 6,
+  "hdd_service_ms": 6.0,
+  "horizon_h": 168,
+  "init_ssd_fill": 0.6,
+  "lease_ttl_h": 2.0,
+  "n_pgs": 512,
+  "nic_bw_mbs": 1250.0,
+  "nodes": 8,
+  "opt_slots": 1,
+  "pg_mean_gb": 90.0,
+  "replace_delay_h": 12.0,
+  "replicas": 3,
+  "rho_cap": 0.95,
+  "ssd_bw_mbs": 1500.0,
+  "ssd_cap_gb": 1920.0,
+  "ssd_per_node": 2,
+  "ssd_service_ms": 0.1,
+  "step_s": 300,
+  "target_hdd_fg_util": 0.3,
+  "warmup_h": 24
+ },
+ "conflicts_per_day": 12.0,
+ "critical_pg_h": 0.0,
+ "data_loss_pgs": 0,
+ "epochs": 98,
+ "failure_records": [
+  {
+   "date": "2025-01-17",
+   "model": "ST14000NM0138"
+  },
+  {
+   "date": "2025-03-11",
+   "model": "HGST HUH721212ALN604"
+  },
+  {
+   "date": "2025-01-03",
+   "model": "HGST HUH721212ALN604"
+  },
+  {
+   "date": "2025-02-17",
+   "model": "ST8000DM002"
+  },
+  {
+   "date": "2025-03-20",
+   "model": "ST8000NM0055"
+  },
+  {
+   "date": "2025-03-15",
+   "model": "TOSHIBA MG07ACA14TA"
+  },
+  {
+   "date": "2025-03-23",
+   "model": "ST8000NM0055"
+  },
+  {
+   "date": "2025-02-26",
+   "model": "ST24000NM002H"
+  }
+ ],
+ "failure_times_h": [
+  3.98,
+  30.151,
+  89.57,
+  104.927,
+  129.136,
+  136.74,
+  147.028,
+  152.116
+ ],
+ "failures": 8,
+ "fg_scale": 836.9802983540743,
+ "hdd_fill_std_end": 0.13175,
+ "hdd_fill_std_mean": 0.06987,
+ "llm_seconds": 3012.9,
+ "malformed_actions": 3,
+ "model": "qwen2.5-7b-q4",
+ "op_inferred": 3,
+ "ops_by_status": {
+  "rebal:completed": 106,
+  "rebal:preempted": 8,
+  "rebuild:completed": 177,
+  "rebuild:preempted": 12,
+  "tier:completed": 63,
+  "tier:preempted": 2
+ },
+ "overrides": [],
+ "p99_ms": 41.405,
+ "prompt_tokens": 118736,
+ "seed": 1,
+ "ssd_ops_share": 0.2926,
+ "started_by_agent": {
+  "rebalance": 114,
+  "repair": 189,
+  "tiering": 65
+ },
+ "tb_done": {
+  "rebal": 13.844,
+  "rebuild": 19.057,
+  "tier": 13.3865
+ },
+ "tb_wasted": {
+  "rebal": 0.3478,
+  "rebuild": 0.2365,
+  "tier": 0.2067
+ },
+ "tokens_per_day": 18597.6,
+ "unparsed_calls": 0,
+ "wall_s": 3016.9,
+ "window_start_h": 24
+}

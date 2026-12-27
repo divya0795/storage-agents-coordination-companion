@@ -1,0 +1,30 @@
+{"t_h": 0.0, "agent": "tiering", "op": "promote", "pg": 316, "status": "started", "op_id": 0, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 0.0, "agent": "tiering", "op": "promote", "pg": 99, "status": "started", "op_id": 1, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 0.0, "agent": "tiering", "op": "promote", "pg": 226, "status": "started", "op_id": 2, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 0, "priority": "normal", "status": "started", "op_id": 3, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 50, "priority": "normal", "status": "started", "op_id": 4, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 67, "priority": "normal", "status": "started", "op_id": 5, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 94, "priority": "normal", "status": "started", "op_id": 6, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 102, "priority": "normal", "status": "started", "op_id": 7, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 128, "priority": "normal", "status": "started", "op_id": 8, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 138, "priority": "normal", "status": "started", "op_id": 9, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 156, "priority": "normal", "status": "started", "op_id": 10, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 184, "priority": "normal", "status": "started", "op_id": 11, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 206, "priority": "normal", "status": "started", "op_id": 12, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 224, "priority": "normal", "status": "started", "op_id": 13, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 243, "priority": "normal", "status": "started", "op_id": 14, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 279, "priority": "normal", "status": "started", "op_id": 15, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 292, "priority": "normal", "status": "started", "op_id": 16, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 322, "priority": "normal", "status": "started", "op_id": 17, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 341, "priority": "normal", "status": "started", "op_id": 18, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 378, "priority": "normal", "status": "started", "op_id": 19, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 402, "priority": "normal", "status": "started", "op_id": 20, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 416, "priority": "normal", "status": "started", "op_id": 21, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 442, "priority": "normal", "status": "started", "op_id": 22, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 467, "priority": "normal", "status": "started", "op_id": 23, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 478, "priority": "normal", "status": "started", "op_id": 24, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 4.0, "agent": "repair", "op": "rebuild", "pg": 501, "priority": "normal", "status": "started", "op_id": 25, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 32.0, "agent": "repair", "op": "rebuild", "pg": 467, "priority": "normal", "status": "invalid", "reason": "pg not degraded"}
+{"t_h": 32.0, "agent": "repair", "op": "rebuild", "pg": 478, "priority": "normal", "status": "invalid", "reason": "pg not degraded"}
+{"t_h": 32.0, "agent": "repair", "op": "rebuild", "pg": 501, "priority": "normal", "status": "invalid", "reason": "pg not degraded"}
+{"t_h": 32.0, "agent": "repair", "op": "rebuild", "pg": 206, "priority": "normal", "status": "invalid", "reason": "pg not degraded"}

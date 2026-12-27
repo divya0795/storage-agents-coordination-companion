@@ -1,0 +1,42 @@
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 14, "priority": "high", "status": "started", "op_id": 0, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 16, "priority": "high", "status": "started", "op_id": 1, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 29, "priority": "high", "status": "started", "op_id": 2, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "repair", "op": "rebuild", "pg": 63, "priority": "high", "status": "started", "op_id": 3, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 58.667, "agent": "rebalance", "op": "move", "pg": 358, "src": 4, "dst": 11, "status": "refused", "reason": "drive d4 reserved for repair"}
+{"t_h": 58.667, "agent": "rebalance", "op": "move", "pg": 7, "src": 4, "dst": 60, "status": "refused", "reason": "drive d4 reserved for repair"}
+{"t_h": 58.667, "agent": "rebalance", "op": "move", "pg": 336, "src": 6, "dst": 60, "status": "refused", "reason": "node link n0 reserved for repair"}
+{"t_h": 78.083, "agent": "rebalance", "op": "move", "pg": 358, "src": 64, "dst": 11, "status": "invalid", "reason": "pg 358 has no replica on d64"}
+{"t_h": 78.083, "agent": "rebalance", "op": "move", "pg": 7, "src": 64, "dst": 60, "status": "invalid", "reason": "pg 7 has no replica on d64"}
+{"t_h": 78.083, "agent": "rebalance", "op": "move", "pg": 336, "src": 65, "dst": 60, "status": "refused", "reason": "pg 336 is degraded; reserved for repair"}
+{"t_h": 137.0, "agent": "tiering", "op": "promote", "pg": 473, "status": "started", "op_id": 4, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 137.0, "agent": "tiering", "op": "demote", "pg": 92, "status": "refused", "reason": "pg 92 is degraded; reserved for repair"}
+{"t_h": 137.0, "agent": "tiering", "op": "demote", "pg": 316, "status": "invalid", "reason": "pg already on hdd"}
+{"t_h": 140.0, "agent": "tiering", "op": "promote", "pg": 381, "status": "refused", "reason": "pg 381 is degraded; reserved for repair"}
+{"t_h": 140.0, "agent": "tiering", "op": "promote", "pg": 420, "status": "started", "op_id": 5, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 142.0, "agent": "tiering", "op": "promote", "pg": 420, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 142.0, "agent": "tiering", "op": "demote", "pg": 381, "status": "refused", "reason": "pg 381 is degraded; reserved for repair"}
+{"t_h": 143.25, "agent": "tiering", "op": "promote", "pg": 381, "status": "refused", "reason": "pg 381 is degraded; reserved for repair"}
+{"t_h": 143.25, "agent": "tiering", "op": "promote", "pg": 420, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 143.25, "agent": "tiering", "op": "demote", "pg": 359, "status": "refused", "reason": "pg 359 is degraded; reserved for repair"}
+{"t_h": 144.0, "agent": "tiering", "op": "promote", "pg": 80, "status": "started", "op_id": 6, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 144.0, "agent": "tiering", "op": "promote", "pg": 251, "status": "refused", "reason": "drive d1 already has an optimisation transfer"}
+{"t_h": 144.0, "agent": "tiering", "op": "demote", "pg": 359, "status": "refused", "reason": "pg 359 is degraded; reserved for repair"}
+{"t_h": 144.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 64, "dst": 11, "status": "invalid", "reason": "pg 358 has no replica on d64"}
+{"t_h": 144.0, "agent": "rebalance", "op": "move", "pg": 7, "src": 64, "dst": 60, "status": "invalid", "reason": "pg 7 has no replica on d64"}
+{"t_h": 144.0, "agent": "rebalance", "op": "move", "pg": 336, "src": 65, "dst": 60, "status": "refused", "reason": "pg 336 is degraded; reserved for repair"}
+{"t_h": 146.0, "agent": "tiering", "op": "promote", "pg": 253, "status": "started", "op_id": 7, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 146.0, "agent": "tiering", "op": "promote", "pg": 307, "status": "refused", "reason": "pg 307 is degraded; reserved for repair"}
+{"t_h": 150.0, "agent": "tiering", "op": "promote", "pg": 253, "status": "invalid", "reason": "pg already on ssd"}
+{"t_h": 150.0, "agent": "tiering", "op": "demote", "pg": 80, "status": "started", "op_id": 8, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 150.917, "agent": "tiering", "op": "promote", "pg": 307, "status": "refused", "reason": "pg 307 is degraded; reserved for repair"}
+{"t_h": 150.917, "agent": "tiering", "op": "demote", "pg": 80, "status": "invalid", "reason": "pg already on hdd"}
+{"t_h": 152.0, "agent": "tiering", "op": "promote", "pg": 400, "status": "started", "op_id": 9, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 152.0, "agent": "tiering", "op": "demote", "pg": 80, "status": "invalid", "reason": "pg already on hdd"}
+{"t_h": 154.0, "agent": "tiering", "op": "promote", "pg": 266, "status": "refused", "reason": "pg 266 is degraded; reserved for repair"}
+{"t_h": 154.0, "agent": "tiering", "op": "promote", "pg": 504, "status": "refused", "reason": "pg 504 is degraded; reserved for repair"}
+{"t_h": 154.0, "agent": "tiering", "op": "promote", "pg": 320, "status": "started", "op_id": 10, "c1": false, "c1_kind": null, "c2": false, "c3": false}
+{"t_h": 154.0, "agent": "rebalance", "op": "move", "pg": 336, "src": 65, "dst": 60, "status": "refused", "reason": "pg 336 is degraded; reserved for repair"}
+{"t_h": 154.0, "agent": "rebalance", "op": "move", "pg": 358, "src": 64, "dst": 11, "status": "refused", "reason": "drive d11 already has an optimisation transfer"}
+{"t_h": 154.0, "agent": "rebalance", "op": "move", "pg": 7, "src": 64, "dst": 60, "status": "invalid", "reason": "pg 7 has no replica on d64"}
+{"t_h": 156.0, "agent": "tiering", "op": "promote", "pg": 504, "status": "refused", "reason": "pg 504 is degraded; reserved for repair"}
+{"t_h": 156.0, "agent": "tiering", "op": "demote", "pg": 320, "status": "started", "op_id": 11, "c1": false, "c1_kind": null, "c2": false, "c3": false}

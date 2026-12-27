@@ -1,0 +1,10 @@
+huggingface_hub==0.36.2
+mlx==0.29.3
+mlx-lm==0.29.1
+mlx-metal==0.29.3
+numpy==2.0.2
+pandas==2.3.3
+safetensors==0.7.0
+scipy==1.13.1
+tokenizers==0.22.2
+transformers==4.57.6

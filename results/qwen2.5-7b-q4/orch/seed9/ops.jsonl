@@ -1,0 +1,366 @@
+{"id": 0, "kind": "tier", "pg": 80, "agent": "tiering", "t_start_h": 0.0, "t_end_h": 0.5, "status": "completed", "moved_gb": 260.23, "meta": {"to": "ssd"}}
+{"id": 1, "kind": "tier", "pg": 320, "agent": "tiering", "t_start_h": 0.0, "t_end_h": 0.333, "status": "completed", "moved_gb": 192.06, "meta": {"to": "ssd"}}
+{"id": 2, "kind": "tier", "pg": 5, "agent": "tiering", "t_start_h": 0.0, "t_end_h": 0.333, "status": "completed", "moved_gb": 191.54, "meta": {"to": "ssd"}}
+{"id": 3, "kind": "rebuild", "pg": 1, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.667, "status": "completed", "moved_gb": 118.62, "meta": {}}
+{"id": 4, "kind": "rebuild", "pg": 43, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.667, "status": "completed", "moved_gb": 131.83, "meta": {}}
+{"id": 5, "kind": "rebuild", "pg": 62, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.583, "status": "completed", "moved_gb": 72.3, "meta": {}}
+{"id": 6, "kind": "rebuild", "pg": 78, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.25, "status": "completed", "moved_gb": 105.23, "meta": {}}
+{"id": 7, "kind": "rebuild", "pg": 89, "agent": "repair", "t_start_h": 8.0, "t_end_h": 10.333, "status": "completed", "moved_gb": 112.81, "meta": {}}
+{"id": 8, "kind": "rebuild", "pg": 119, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.0, "status": "completed", "moved_gb": 65.43, "meta": {}}
+{"id": 9, "kind": "rebuild", "pg": 127, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.917, "status": "completed", "moved_gb": 88.33, "meta": {}}
+{"id": 10, "kind": "rebuild", "pg": 152, "agent": "repair", "t_start_h": 8.0, "t_end_h": 8.833, "status": "completed", "moved_gb": 87.62, "meta": {}}
+{"id": 11, "kind": "rebuild", "pg": 163, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.0, "status": "completed", "moved_gb": 71.24, "meta": {}}
+{"id": 12, "kind": "rebuild", "pg": 173, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.833, "status": "completed", "moved_gb": 84.63, "meta": {}}
+{"id": 13, "kind": "rebuild", "pg": 191, "agent": "repair", "t_start_h": 8.0, "t_end_h": 10.167, "status": "completed", "moved_gb": 123.02, "meta": {}}
+{"id": 14, "kind": "rebuild", "pg": 208, "agent": "repair", "t_start_h": 8.0, "t_end_h": 8.667, "status": "completed", "moved_gb": 74.77, "meta": {}}
+{"id": 15, "kind": "rebuild", "pg": 222, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.667, "status": "completed", "moved_gb": 76.7, "meta": {}}
+{"id": 16, "kind": "rebuild", "pg": 235, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.667, "status": "completed", "moved_gb": 119.32, "meta": {}}
+{"id": 17, "kind": "rebuild", "pg": 265, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.083, "status": "completed", "moved_gb": 68.78, "meta": {}}
+{"id": 18, "kind": "rebuild", "pg": 275, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.333, "status": "completed", "moved_gb": 115.8, "meta": {}}
+{"id": 19, "kind": "rebuild", "pg": 288, "agent": "repair", "t_start_h": 8.0, "t_end_h": 10.417, "status": "completed", "moved_gb": 128.84, "meta": {}}
+{"id": 20, "kind": "rebuild", "pg": 312, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.167, "status": "completed", "moved_gb": 116.15, "meta": {}}
+{"id": 21, "kind": "rebuild", "pg": 331, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.333, "status": "completed", "moved_gb": 82.87, "meta": {}}
+{"id": 22, "kind": "rebuild", "pg": 353, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.417, "status": "completed", "moved_gb": 99.25, "meta": {}}
+{"id": 23, "kind": "rebuild", "pg": 380, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.333, "status": "completed", "moved_gb": 109.99, "meta": {}}
+{"id": 24, "kind": "rebuild", "pg": 394, "agent": "repair", "t_start_h": 8.0, "t_end_h": 8.417, "status": "completed", "moved_gb": 67.72, "meta": {}}
+{"id": 25, "kind": "rebuild", "pg": 403, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.333, "status": "completed", "moved_gb": 108.93, "meta": {}}
+{"id": 26, "kind": "rebuild", "pg": 420, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.583, "status": "completed", "moved_gb": 119.68, "meta": {}}
+{"id": 27, "kind": "rebuild", "pg": 445, "agent": "repair", "t_start_h": 8.0, "t_end_h": 10.083, "status": "completed", "moved_gb": 126.02, "meta": {}}
+{"id": 28, "kind": "rebuild", "pg": 460, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.667, "status": "completed", "moved_gb": 80.93, "meta": {}}
+{"id": 29, "kind": "rebuild", "pg": 480, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.667, "status": "completed", "moved_gb": 132.01, "meta": {}}
+{"id": 30, "kind": "rebuild", "pg": 497, "agent": "repair", "t_start_h": 8.0, "t_end_h": 9.667, "status": "completed", "moved_gb": 125.67, "meta": {}}
+{"id": 31, "kind": "rebuild", "pg": 0, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.5, "status": "completed", "moved_gb": 120.03, "meta": {}}
+{"id": 32, "kind": "rebuild", "pg": 34, "agent": "repair", "t_start_h": 11.083, "t_end_h": 11.917, "status": "completed", "moved_gb": 100.48, "meta": {}}
+{"id": 33, "kind": "rebuild", "pg": 54, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.917, "status": "completed", "moved_gb": 82.51, "meta": {}}
+{"id": 34, "kind": "rebuild", "pg": 77, "agent": "repair", "t_start_h": 11.083, "t_end_h": 11.583, "status": "completed", "moved_gb": 83.04, "meta": {}}
+{"id": 35, "kind": "rebuild", "pg": 98, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.5, "status": "completed", "moved_gb": 121.26, "meta": {}}
+{"id": 36, "kind": "rebuild", "pg": 113, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.167, "status": "completed", "moved_gb": 103.83, "meta": {}}
+{"id": 37, "kind": "rebuild", "pg": 129, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.167, "status": "completed", "moved_gb": 83.57, "meta": {}}
+{"id": 38, "kind": "rebuild", "pg": 158, "agent": "repair", "t_start_h": 11.083, "t_end_h": 11.583, "status": "completed", "moved_gb": 79.52, "meta": {}}
+{"id": 39, "kind": "rebuild", "pg": 170, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.25, "status": "completed", "moved_gb": 112.46, "meta": {}}
+{"id": 40, "kind": "rebuild", "pg": 185, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.417, "status": "completed", "moved_gb": 68.6, "meta": {}}
+{"id": 41, "kind": "rebuild", "pg": 210, "agent": "repair", "t_start_h": 11.083, "t_end_h": 11.667, "status": "completed", "moved_gb": 65.61, "meta": {}}
+{"id": 42, "kind": "rebuild", "pg": 215, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.083, "status": "completed", "moved_gb": 101.01, "meta": {}}
+{"id": 43, "kind": "rebuild", "pg": 253, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.5, "status": "completed", "moved_gb": 61.91, "meta": {}}
+{"id": 44, "kind": "rebuild", "pg": 280, "agent": "repair", "t_start_h": 11.083, "t_end_h": 11.917, "status": "completed", "moved_gb": 124.08, "meta": {}}
+{"id": 45, "kind": "rebuild", "pg": 301, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.5, "status": "completed", "moved_gb": 125.31, "meta": {}}
+{"id": 46, "kind": "rebuild", "pg": 312, "agent": "repair", "t_start_h": 11.083, "t_end_h": 13.0, "status": "completed", "moved_gb": 116.15, "meta": {}}
+{"id": 47, "kind": "rebuild", "pg": 328, "agent": "repair", "t_start_h": 11.083, "t_end_h": 11.917, "status": "completed", "moved_gb": 77.58, "meta": {}}
+{"id": 48, "kind": "rebuild", "pg": 352, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.25, "status": "completed", "moved_gb": 80.4, "meta": {}}
+{"id": 49, "kind": "rebuild", "pg": 363, "agent": "repair", "t_start_h": 11.083, "t_end_h": 13.333, "status": "completed", "moved_gb": 124.43, "meta": {}}
+{"id": 50, "kind": "rebuild", "pg": 391, "agent": "repair", "t_start_h": 11.083, "t_end_h": 11.75, "status": "completed", "moved_gb": 87.97, "meta": {}}
+{"id": 51, "kind": "rebuild", "pg": 410, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.417, "status": "completed", "moved_gb": 114.57, "meta": {}}
+{"id": 52, "kind": "rebuild", "pg": 445, "agent": "repair", "t_start_h": 11.083, "t_end_h": 13.417, "status": "completed", "moved_gb": 126.02, "meta": {}}
+{"id": 53, "kind": "rebuild", "pg": 460, "agent": "repair", "t_start_h": 11.083, "t_end_h": 11.5, "status": "completed", "moved_gb": 80.93, "meta": {}}
+{"id": 54, "kind": "rebuild", "pg": 476, "agent": "repair", "t_start_h": 11.083, "t_end_h": 12.0, "status": "completed", "moved_gb": 78.82, "meta": {}}
+{"id": 55, "kind": "rebuild", "pg": 487, "agent": "repair", "t_start_h": 11.083, "t_end_h": 13.083, "status": "completed", "moved_gb": 119.85, "meta": {}}
+{"id": 56, "kind": "rebal", "pg": 157, "agent": "rebalance", "t_start_h": 23.167, "t_end_h": 24.833, "status": "completed", "moved_gb": 134.12, "meta": {"src": 2, "dst": 58}}
+{"id": 57, "kind": "rebal", "pg": 374, "agent": "rebalance", "t_start_h": 23.167, "t_end_h": 24.833, "status": "completed", "moved_gb": 133.59, "meta": {"src": 2, "dst": 64}}
+{"id": 58, "kind": "rebal", "pg": 171, "agent": "rebalance", "t_start_h": 23.167, "t_end_h": 24.0, "status": "completed", "moved_gb": 133.24, "meta": {"src": 7, "dst": 65}}
+{"id": 59, "kind": "rebal", "pg": 157, "agent": "rebalance", "t_start_h": 26.0, "t_end_h": 28.417, "status": "completed", "moved_gb": 134.12, "meta": {"src": 20, "dst": 64}}
+{"id": 60, "kind": "rebal", "pg": 84, "agent": "rebalance", "t_start_h": 26.0, "t_end_h": 28.417, "status": "completed", "moved_gb": 133.94, "meta": {"src": 20, "dst": 65}}
+{"id": 61, "kind": "rebal", "pg": 503, "agent": "rebalance", "t_start_h": 26.0, "t_end_h": 27.167, "status": "completed", "moved_gb": 134.82, "meta": {"src": 19, "dst": 65}}
+{"id": 62, "kind": "rebal", "pg": 474, "agent": "rebalance", "t_start_h": 28.0, "t_end_h": 28.833, "status": "completed", "moved_gb": 133.77, "meta": {"src": 22, "dst": 64}}
+{"id": 63, "kind": "rebal", "pg": 272, "agent": "rebalance", "t_start_h": 30.0, "t_end_h": 32.167, "status": "completed", "moved_gb": 134.47, "meta": {"src": 18, "dst": 64}}
+{"id": 64, "kind": "rebal", "pg": 171, "agent": "rebalance", "t_start_h": 30.0, "t_end_h": 32.167, "status": "completed", "moved_gb": 133.24, "meta": {"src": 18, "dst": 64}}
+{"id": 65, "kind": "rebal", "pg": 336, "agent": "rebalance", "t_start_h": 30.0, "t_end_h": 32.167, "status": "completed", "moved_gb": 130.07, "meta": {"src": 6, "dst": 64}}
+{"id": 66, "kind": "rebal", "pg": 43, "agent": "rebalance", "t_start_h": 34.0, "t_end_h": 36.25, "status": "completed", "moved_gb": 131.83, "meta": {"src": 5, "dst": 65}}
+{"id": 67, "kind": "rebal", "pg": 322, "agent": "rebalance", "t_start_h": 34.0, "t_end_h": 36.25, "status": "completed", "moved_gb": 129.89, "meta": {"src": 5, "dst": 65}}
+{"id": 68, "kind": "rebal", "pg": 330, "agent": "rebalance", "t_start_h": 34.0, "t_end_h": 35.833, "status": "completed", "moved_gb": 129.72, "meta": {"src": 7, "dst": 65}}
+{"id": 69, "kind": "rebal", "pg": 358, "agent": "rebalance", "t_start_h": 36.0, "t_end_h": 36.833, "status": "completed", "moved_gb": 130.6, "meta": {"src": 4, "dst": 64}}
+{"id": 70, "kind": "tier", "pg": 360, "agent": "tiering", "t_start_h": 38.0, "t_end_h": 39.333, "status": "completed", "moved_gb": 214.78, "meta": {"to": "ssd"}}
+{"id": 71, "kind": "tier", "pg": 33, "agent": "tiering", "t_start_h": 38.0, "t_end_h": 38.417, "status": "completed", "moved_gb": 193.65, "meta": {"to": "ssd"}}
+{"id": 72, "kind": "tier", "pg": 432, "agent": "tiering", "t_start_h": 38.0, "t_end_h": 38.5, "status": "completed", "moved_gb": 208.97, "meta": {"to": "ssd"}}
+{"id": 73, "kind": "rebal", "pg": 12, "agent": "rebalance", "t_start_h": 38.0, "t_end_h": 40.167, "status": "completed", "moved_gb": 134.65, "meta": {"src": 51, "dst": 64}}
+{"id": 74, "kind": "rebal", "pg": 288, "agent": "rebalance", "t_start_h": 38.0, "t_end_h": 40.167, "status": "completed", "moved_gb": 128.84, "meta": {"src": 51, "dst": 65}}
+{"id": 75, "kind": "rebal", "pg": 112, "agent": "rebalance", "t_start_h": 38.0, "t_end_h": 39.083, "status": "completed", "moved_gb": 134.3, "meta": {"src": 19, "dst": 64}}
+{"id": 76, "kind": "rebuild", "pg": 9, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.583, "status": "completed", "moved_gb": 89.91, "meta": {}}
+{"id": 77, "kind": "rebuild", "pg": 17, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.0, "status": "completed", "moved_gb": 64.37, "meta": {}}
+{"id": 78, "kind": "rebuild", "pg": 38, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.333, "status": "completed", "moved_gb": 74.24, "meta": {}}
+{"id": 79, "kind": "rebuild", "pg": 49, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.833, "status": "completed", "moved_gb": 90.26, "meta": {}}
+{"id": 80, "kind": "rebuild", "pg": 82, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.167, "status": "completed", "moved_gb": 67.54, "meta": {}}
+{"id": 81, "kind": "rebuild", "pg": 99, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.083, "status": "completed", "moved_gb": 65.96, "meta": {}}
+{"id": 82, "kind": "rebuild", "pg": 110, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.75, "status": "completed", "moved_gb": 100.3, "meta": {}}
+{"id": 83, "kind": "rebuild", "pg": 127, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.5, "status": "completed", "moved_gb": 88.33, "meta": {}}
+{"id": 84, "kind": "rebuild", "pg": 145, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.833, "status": "completed", "moved_gb": 125.14, "meta": {}}
+{"id": 85, "kind": "rebuild", "pg": 180, "agent": "repair", "t_start_h": 41.25, "t_end_h": 41.833, "status": "completed", "moved_gb": 91.67, "meta": {}}
+{"id": 86, "kind": "rebuild", "pg": 192, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.0, "status": "completed", "moved_gb": 93.79, "meta": {}}
+{"id": 87, "kind": "rebuild", "pg": 213, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.583, "status": "completed", "moved_gb": 133.06, "meta": {}}
+{"id": 88, "kind": "rebuild", "pg": 236, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.833, "status": "completed", "moved_gb": 131.48, "meta": {}}
+{"id": 89, "kind": "rebuild", "pg": 264, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.25, "status": "completed", "moved_gb": 73.88, "meta": {}}
+{"id": 90, "kind": "rebuild", "pg": 281, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.667, "status": "completed", "moved_gb": 96.25, "meta": {}}
+{"id": 91, "kind": "rebuild", "pg": 312, "agent": "repair", "t_start_h": 41.25, "t_end_h": 43.0, "status": "completed", "moved_gb": 116.15, "meta": {}}
+{"id": 92, "kind": "rebuild", "pg": 346, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.583, "status": "completed", "moved_gb": 131.13, "meta": {}}
+{"id": 93, "kind": "rebuild", "pg": 386, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.583, "status": "completed", "moved_gb": 113.69, "meta": {}}
+{"id": 94, "kind": "rebuild", "pg": 402, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.5, "status": "completed", "moved_gb": 98.72, "meta": {}}
+{"id": 95, "kind": "rebuild", "pg": 430, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.25, "status": "completed", "moved_gb": 83.92, "meta": {}}
+{"id": 96, "kind": "rebuild", "pg": 440, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.833, "status": "completed", "moved_gb": 90.09, "meta": {}}
+{"id": 97, "kind": "rebuild", "pg": 468, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.167, "status": "completed", "moved_gb": 89.56, "meta": {}}
+{"id": 98, "kind": "rebuild", "pg": 489, "agent": "repair", "t_start_h": 41.25, "t_end_h": 42.667, "status": "completed", "moved_gb": 122.85, "meta": {}}
+{"id": 99, "kind": "rebal", "pg": 334, "agent": "rebalance", "t_start_h": 42.0, "t_end_h": 44.25, "status": "completed", "moved_gb": 131.3, "meta": {"src": 2, "dst": 65}}
+{"id": 100, "kind": "rebal", "pg": 294, "agent": "rebalance", "t_start_h": 42.0, "t_end_h": 44.083, "status": "completed", "moved_gb": 128.31, "meta": {"src": 2, "dst": 64}}
+{"id": 101, "kind": "rebal", "pg": 12, "agent": "rebalance", "t_start_h": 42.0, "t_end_h": 42.917, "status": "completed", "moved_gb": 134.65, "meta": {"src": 3, "dst": 15}}
+{"id": 102, "kind": "rebal", "pg": 213, "agent": "rebalance", "t_start_h": 44.0, "t_end_h": 44.917, "status": "completed", "moved_gb": 133.06, "meta": {"src": 22, "dst": 65}}
+{"id": 103, "kind": "rebuild", "pg": 508, "agent": "repair", "t_start_h": 46.0, "t_end_h": 46.833, "status": "completed", "moved_gb": 135.0, "meta": {}}
+{"id": 104, "kind": "rebal", "pg": 304, "agent": "rebalance", "t_start_h": 46.25, "t_end_h": 47.75, "status": "completed", "moved_gb": 132.71, "meta": {"src": 19, "dst": 65}}
+{"id": 105, "kind": "rebal", "pg": 414, "agent": "rebalance", "t_start_h": 46.25, "t_end_h": 47.75, "status": "completed", "moved_gb": 130.24, "meta": {"src": 19, "dst": 65}}
+{"id": 106, "kind": "rebal", "pg": 330, "agent": "rebalance", "t_start_h": 46.25, "t_end_h": 47.0, "status": "completed", "moved_gb": 129.72, "meta": {"src": 21, "dst": 64}}
+{"id": 107, "kind": "rebuild", "pg": 9, "agent": "repair", "t_start_h": 48.0, "t_end_h": 48.583, "status": "completed", "moved_gb": 89.91, "meta": {}}
+{"id": 108, "kind": "rebuild", "pg": 18, "agent": "repair", "t_start_h": 48.0, "t_end_h": 48.75, "status": "completed", "moved_gb": 94.67, "meta": {}}
+{"id": 109, "kind": "rebuild", "pg": 56, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.083, "status": "completed", "moved_gb": 87.09, "meta": {}}
+{"id": 110, "kind": "rebuild", "pg": 78, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.417, "status": "completed", "moved_gb": 105.23, "meta": {}}
+{"id": 111, "kind": "rebuild", "pg": 96, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.333, "status": "completed", "moved_gb": 111.75, "meta": {}}
+{"id": 112, "kind": "rebuild", "pg": 110, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.5, "status": "completed", "moved_gb": 100.3, "meta": {}}
+{"id": 113, "kind": "rebuild", "pg": 130, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.25, "status": "completed", "moved_gb": 102.24, "meta": {}}
+{"id": 114, "kind": "rebuild", "pg": 145, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.25, "status": "completed", "moved_gb": 125.14, "meta": {}}
+{"id": 115, "kind": "rebuild", "pg": 176, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.5, "status": "completed", "moved_gb": 123.55, "meta": {}}
+{"id": 116, "kind": "rebuild", "pg": 196, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.333, "status": "completed", "moved_gb": 95.9, "meta": {}}
+{"id": 117, "kind": "rebuild", "pg": 220, "agent": "repair", "t_start_h": 48.0, "t_end_h": 48.917, "status": "completed", "moved_gb": 82.16, "meta": {}}
+{"id": 118, "kind": "rebuild", "pg": 236, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.583, "status": "completed", "moved_gb": 131.48, "meta": {}}
+{"id": 119, "kind": "rebuild", "pg": 286, "agent": "repair", "t_start_h": 48.0, "t_end_h": 48.5, "status": "completed", "moved_gb": 84.8, "meta": {}}
+{"id": 120, "kind": "rebuild", "pg": 308, "agent": "repair", "t_start_h": 48.0, "t_end_h": 48.833, "status": "completed", "moved_gb": 64.73, "meta": {}}
+{"id": 121, "kind": "rebuild", "pg": 326, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.583, "status": "completed", "moved_gb": 126.37, "meta": {}}
+{"id": 122, "kind": "rebuild", "pg": 345, "agent": "repair", "t_start_h": 48.0, "t_end_h": 48.583, "status": "completed", "moved_gb": 104.0, "meta": {}}
+{"id": 123, "kind": "rebuild", "pg": 352, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.25, "status": "completed", "moved_gb": 80.4, "meta": {}}
+{"id": 124, "kind": "rebuild", "pg": 368, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.0, "status": "completed", "moved_gb": 64.9, "meta": {}}
+{"id": 125, "kind": "rebuild", "pg": 389, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.333, "status": "completed", "moved_gb": 127.78, "meta": {}}
+{"id": 126, "kind": "rebuild", "pg": 407, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.167, "status": "completed", "moved_gb": 91.85, "meta": {}}
+{"id": 127, "kind": "rebuild", "pg": 423, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.75, "status": "completed", "moved_gb": 125.49, "meta": {}}
+{"id": 128, "kind": "rebuild", "pg": 456, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.083, "status": "completed", "moved_gb": 115.1, "meta": {}}
+{"id": 129, "kind": "rebuild", "pg": 474, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.083, "status": "completed", "moved_gb": 133.77, "meta": {}}
+{"id": 130, "kind": "rebuild", "pg": 497, "agent": "repair", "t_start_h": 48.0, "t_end_h": 49.75, "status": "completed", "moved_gb": 125.67, "meta": {}}
+{"id": 131, "kind": "rebal", "pg": 309, "agent": "rebalance", "t_start_h": 50.917, "t_end_h": 52.583, "status": "completed", "moved_gb": 132.89, "meta": {"src": 18, "dst": 64}}
+{"id": 132, "kind": "rebal", "pg": 332, "agent": "rebalance", "t_start_h": 50.917, "t_end_h": 52.583, "status": "completed", "moved_gb": 127.07, "meta": {"src": 18, "dst": 64}}
+{"id": 133, "kind": "rebal", "pg": 389, "agent": "rebalance", "t_start_h": 50.917, "t_end_h": 51.667, "status": "completed", "moved_gb": 127.78, "meta": {"src": 39, "dst": 65}}
+{"id": 134, "kind": "tier", "pg": 359, "agent": "tiering", "t_start_h": 52.0, "t_end_h": 52.417, "status": "completed", "moved_gb": 183.61, "meta": {"to": "ssd"}}
+{"id": 135, "kind": "rebal", "pg": 262, "agent": "rebalance", "t_start_h": 53.25, "t_end_h": 55.0, "status": "completed", "moved_gb": 124.78, "meta": {"src": 7, "dst": 66}}
+{"id": 136, "kind": "rebal", "pg": 363, "agent": "rebalance", "t_start_h": 53.25, "t_end_h": 55.0, "status": "completed", "moved_gb": 124.43, "meta": {"src": 7, "dst": 64}}
+{"id": 137, "kind": "rebal", "pg": 334, "agent": "rebalance", "t_start_h": 53.25, "t_end_h": 54.417, "status": "completed", "moved_gb": 131.3, "meta": {"src": 20, "dst": 66}}
+{"id": 138, "kind": "rebuild", "pg": 482, "agent": "repair", "t_start_h": 56.0, "t_end_h": 56.917, "status": "completed", "moved_gb": 118.97, "meta": {}}
+{"id": 139, "kind": "tier", "pg": 53, "agent": "tiering", "t_start_h": 58.0, "t_end_h": 58.417, "status": "completed", "moved_gb": 195.76, "meta": {"to": "ssd"}}
+{"id": 140, "kind": "tier", "pg": 181, "agent": "tiering", "t_start_h": 58.0, "t_end_h": 59.417, "status": "completed", "moved_gb": 199.99, "meta": {"to": "ssd"}}
+{"id": 141, "kind": "tier", "pg": 400, "agent": "tiering", "t_start_h": 58.0, "t_end_h": 59.5, "status": "completed", "moved_gb": 239.09, "meta": {"to": "ssd"}}
+{"id": 142, "kind": "rebal", "pg": 117, "agent": "rebalance", "t_start_h": 58.0, "t_end_h": 60.083, "status": "completed", "moved_gb": 130.95, "meta": {"src": 22, "dst": 65}}
+{"id": 143, "kind": "rebal", "pg": 492, "agent": "rebalance", "t_start_h": 58.0, "t_end_h": 59.417, "status": "completed", "moved_gb": 127.6, "meta": {"src": 22, "dst": 66}}
+{"id": 144, "kind": "rebal", "pg": 304, "agent": "rebalance", "t_start_h": 58.0, "t_end_h": 59.417, "status": "completed", "moved_gb": 132.71, "meta": {"src": 55, "dst": 66}}
+{"id": 145, "kind": "rebal", "pg": 341, "agent": "rebalance", "t_start_h": 60.0, "t_end_h": 61.667, "status": "completed", "moved_gb": 133.41, "meta": {"src": 38, "dst": 67}}
+{"id": 146, "kind": "rebal", "pg": 346, "agent": "rebalance", "t_start_h": 60.0, "t_end_h": 61.667, "status": "completed", "moved_gb": 131.13, "meta": {"src": 38, "dst": 67}}
+{"id": 147, "kind": "rebal", "pg": 7, "agent": "rebalance", "t_start_h": 60.0, "t_end_h": 61.083, "status": "completed", "moved_gb": 129.54, "meta": {"src": 4, "dst": 64}}
+{"id": 148, "kind": "rebuild", "pg": 15, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.25, "status": "completed", "moved_gb": 105.59, "meta": {}}
+{"id": 149, "kind": "rebuild", "pg": 27, "agent": "repair", "t_start_h": 62.0, "t_end_h": 62.833, "status": "completed", "moved_gb": 65.78, "meta": {}}
+{"id": 150, "kind": "rebuild", "pg": 34, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.083, "status": "completed", "moved_gb": 100.48, "meta": {}}
+{"id": 151, "kind": "rebuild", "pg": 61, "agent": "repair", "t_start_h": 62.0, "t_end_h": 62.5, "status": "completed", "moved_gb": 71.07, "meta": {}}
+{"id": 152, "kind": "rebuild", "pg": 95, "agent": "repair", "t_start_h": 62.0, "t_end_h": 62.583, "status": "completed", "moved_gb": 103.65, "meta": {}}
+{"id": 153, "kind": "rebuild", "pg": 116, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.333, "status": "completed", "moved_gb": 99.6, "meta": {}}
+{"id": 154, "kind": "rebuild", "pg": 150, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.833, "status": "completed", "moved_gb": 115.98, "meta": {}}
+{"id": 155, "kind": "rebuild", "pg": 173, "agent": "repair", "t_start_h": 62.0, "t_end_h": 62.583, "status": "completed", "moved_gb": 84.63, "meta": {}}
+{"id": 156, "kind": "rebuild", "pg": 180, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.167, "status": "completed", "moved_gb": 91.67, "meta": {}}
+{"id": 157, "kind": "rebuild", "pg": 191, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.583, "status": "completed", "moved_gb": 123.02, "meta": {}}
+{"id": 158, "kind": "rebuild", "pg": 209, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.167, "status": "completed", "moved_gb": 85.16, "meta": {}}
+{"id": 159, "kind": "rebuild", "pg": 220, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.5, "status": "completed", "moved_gb": 82.16, "meta": {}}
+{"id": 160, "kind": "rebuild", "pg": 237, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.167, "status": "completed", "moved_gb": 121.44, "meta": {}}
+{"id": 161, "kind": "rebuild", "pg": 261, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.75, "status": "completed", "moved_gb": 100.13, "meta": {}}
+{"id": 162, "kind": "rebuild", "pg": 284, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.417, "status": "completed", "moved_gb": 107.0, "meta": {}}
+{"id": 163, "kind": "rebuild", "pg": 298, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.417, "status": "completed", "moved_gb": 106.12, "meta": {}}
+{"id": 164, "kind": "rebuild", "pg": 332, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.583, "status": "completed", "moved_gb": 127.07, "meta": {}}
+{"id": 165, "kind": "rebuild", "pg": 347, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.167, "status": "completed", "moved_gb": 80.23, "meta": {}}
+{"id": 166, "kind": "rebuild", "pg": 380, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.417, "status": "completed", "moved_gb": 109.99, "meta": {}}
+{"id": 167, "kind": "rebuild", "pg": 410, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.167, "status": "completed", "moved_gb": 114.57, "meta": {}}
+{"id": 168, "kind": "rebuild", "pg": 429, "agent": "repair", "t_start_h": 62.0, "t_end_h": 63.0, "status": "completed", "moved_gb": 65.08, "meta": {}}
+{"id": 169, "kind": "rebuild", "pg": 442, "agent": "repair", "t_start_h": 62.0, "t_end_h": 62.917, "status": "completed", "moved_gb": 119.15, "meta": {}}
+{"id": 170, "kind": "rebuild", "pg": 465, "agent": "repair", "t_start_h": 62.0, "t_end_h": 62.917, "status": "completed", "moved_gb": 79.87, "meta": {}}
+{"id": 171, "kind": "rebuild", "pg": 369, "agent": "repair", "t_start_h": 62.917, "t_end_h": 63.5, "status": "completed", "moved_gb": 99.77, "meta": {}}
+{"id": 172, "kind": "rebuild", "pg": 499, "agent": "repair", "t_start_h": 62.917, "t_end_h": 63.75, "status": "completed", "moved_gb": 123.9, "meta": {}}
+{"id": 173, "kind": "rebal", "pg": 108, "agent": "rebalance", "t_start_h": 64.0, "t_end_h": 65.583, "status": "completed", "moved_gb": 127.25, "meta": {"src": 39, "dst": 67}}
+{"id": 174, "kind": "rebal", "pg": 332, "agent": "rebalance", "t_start_h": 64.0, "t_end_h": 65.583, "status": "completed", "moved_gb": 127.07, "meta": {"src": 39, "dst": 68}}
+{"id": 175, "kind": "rebal", "pg": 288, "agent": "rebalance", "t_start_h": 64.0, "t_end_h": 65.25, "status": "completed", "moved_gb": 128.84, "meta": {"src": 6, "dst": 68}}
+{"id": 176, "kind": "rebal", "pg": 145, "agent": "rebalance", "t_start_h": 66.0, "t_end_h": 67.417, "status": "completed", "moved_gb": 125.14, "meta": {"src": 18, "dst": 68}}
+{"id": 177, "kind": "rebal", "pg": 106, "agent": "rebalance", "t_start_h": 66.0, "t_end_h": 67.333, "status": "completed", "moved_gb": 118.44, "meta": {"src": 18, "dst": 67}}
+{"id": 178, "kind": "rebal", "pg": 309, "agent": "rebalance", "t_start_h": 66.0, "t_end_h": 67.333, "status": "completed", "moved_gb": 132.89, "meta": {"src": 63, "dst": 68}}
+{"id": 179, "kind": "rebal", "pg": 502, "agent": "rebalance", "t_start_h": 68.0, "t_end_h": 70.083, "status": "completed", "moved_gb": 127.43, "meta": {"src": 6, "dst": 68}}
+{"id": 180, "kind": "rebal", "pg": 108, "agent": "rebalance", "t_start_h": 68.0, "t_end_h": 70.083, "status": "completed", "moved_gb": 127.25, "meta": {"src": 6, "dst": 68}}
+{"id": 181, "kind": "rebal", "pg": 508, "agent": "rebalance", "t_start_h": 68.0, "t_end_h": 70.167, "status": "completed", "moved_gb": 135.0, "meta": {"src": 50, "dst": 68}}
+{"id": 182, "kind": "rebal", "pg": 203, "agent": "rebalance", "t_start_h": 72.0, "t_end_h": 73.833, "status": "completed", "moved_gb": 132.36, "meta": {"src": 3, "dst": 67}}
+{"id": 183, "kind": "rebal", "pg": 433, "agent": "rebalance", "t_start_h": 72.0, "t_end_h": 73.75, "status": "completed", "moved_gb": 128.13, "meta": {"src": 3, "dst": 66}}
+{"id": 184, "kind": "rebal", "pg": 157, "agent": "rebalance", "t_start_h": 72.0, "t_end_h": 73.583, "status": "completed", "moved_gb": 134.12, "meta": {"src": 58, "dst": 66}}
+{"id": 185, "kind": "rebal", "pg": 84, "agent": "rebalance", "t_start_h": 74.0, "t_end_h": 75.75, "status": "completed", "moved_gb": 133.94, "meta": {"src": 52, "dst": 67}}
+{"id": 186, "kind": "rebal", "pg": 322, "agent": "rebalance", "t_start_h": 74.0, "t_end_h": 75.75, "status": "completed", "moved_gb": 129.89, "meta": {"src": 52, "dst": 68}}
+{"id": 187, "kind": "rebal", "pg": 508, "agent": "rebalance", "t_start_h": 74.0, "t_end_h": 75.0, "status": "completed", "moved_gb": 135.0, "meta": {"src": 30, "dst": 66}}
+{"id": 188, "kind": "rebal", "pg": 98, "agent": "rebalance", "t_start_h": 76.0, "t_end_h": 77.5, "status": "completed", "moved_gb": 121.26, "meta": {"src": 7, "dst": 67}}
+{"id": 189, "kind": "rebal", "pg": 485, "agent": "rebalance", "t_start_h": 76.0, "t_end_h": 77.5, "status": "completed", "moved_gb": 120.21, "meta": {"src": 7, "dst": 67}}
+{"id": 190, "kind": "rebal", "pg": 507, "agent": "rebalance", "t_start_h": 76.0, "t_end_h": 76.75, "status": "completed", "moved_gb": 126.9, "meta": {"src": 20, "dst": 68}}
+{"id": 191, "kind": "tier", "pg": 473, "agent": "tiering", "t_start_h": 78.0, "t_end_h": 78.417, "status": "completed", "moved_gb": 206.86, "meta": {"to": "ssd"}}
+{"id": 192, "kind": "rebal", "pg": 346, "agent": "rebalance", "t_start_h": 78.0, "t_end_h": 79.667, "status": "completed", "moved_gb": 131.13, "meta": {"src": 54, "dst": 66}}
+{"id": 193, "kind": "rebal", "pg": 124, "agent": "rebalance", "t_start_h": 78.0, "t_end_h": 79.667, "status": "completed", "moved_gb": 130.77, "meta": {"src": 54, "dst": 68}}
+{"id": 194, "kind": "rebal", "pg": 169, "agent": "rebalance", "t_start_h": 78.0, "t_end_h": 79.25, "status": "completed", "moved_gb": 128.66, "meta": {"src": 21, "dst": 68}}
+{"id": 195, "kind": "tier", "pg": 504, "agent": "tiering", "t_start_h": 80.0, "t_end_h": 80.417, "status": "completed", "moved_gb": 186.78, "meta": {"to": "ssd"}}
+{"id": 196, "kind": "tier", "pg": 432, "agent": "tiering", "t_start_h": 80.0, "t_end_h": 80.833, "status": "completed", "moved_gb": 208.97, "meta": {"to": "hdd"}}
+{"id": 197, "kind": "rebal", "pg": 503, "agent": "rebalance", "t_start_h": 80.0, "t_end_h": 82.667, "status": "completed", "moved_gb": 134.82, "meta": {"src": 53, "dst": 67}}
+{"id": 198, "kind": "rebal", "pg": 112, "agent": "rebalance", "t_start_h": 80.0, "t_end_h": 82.667, "status": "completed", "moved_gb": 134.3, "meta": {"src": 53, "dst": 66}}
+{"id": 199, "kind": "rebal", "pg": 236, "agent": "rebalance", "t_start_h": 80.0, "t_end_h": 81.417, "status": "completed", "moved_gb": 131.48, "meta": {"src": 26, "dst": 66}}
+{"id": 200, "kind": "rebal", "pg": 155, "agent": "rebalance", "t_start_h": 84.0, "t_end_h": 84.083, "status": "completed", "moved_gb": 79.17, "meta": {"src": 41, "dst": 56}}
+{"id": 201, "kind": "rebal", "pg": 469, "agent": "rebalance", "t_start_h": 84.0, "t_end_h": 84.083, "status": "completed", "moved_gb": 75.65, "meta": {"src": 41, "dst": 24}}
+{"id": 202, "kind": "rebal", "pg": 493, "agent": "rebalance", "t_start_h": 84.0, "t_end_h": 84.167, "status": "completed", "moved_gb": 96.43, "meta": {"src": 0, "dst": 56}}
+{"id": 203, "kind": "rebal", "pg": 326, "agent": "rebalance", "t_start_h": 86.0, "t_end_h": 87.5, "status": "completed", "moved_gb": 126.37, "meta": {"src": 51, "dst": 67}}
+{"id": 204, "kind": "rebal", "pg": 145, "agent": "rebalance", "t_start_h": 86.0, "t_end_h": 87.5, "status": "completed", "moved_gb": 125.14, "meta": {"src": 51, "dst": 67}}
+{"id": 205, "kind": "rebal", "pg": 400, "agent": "rebalance", "t_start_h": 86.0, "t_end_h": 86.083, "status": "completed", "moved_gb": 79.7, "meta": {"src": 16, "dst": 57}}
+{"id": 206, "kind": "tier", "pg": 368, "agent": "tiering", "t_start_h": 88.0, "t_end_h": 88.833, "status": "completed", "moved_gb": 194.71, "meta": {"to": "ssd"}}
+{"id": 207, "kind": "tier", "pg": 381, "agent": "tiering", "t_start_h": 88.0, "t_end_h": 88.833, "status": "completed", "moved_gb": 185.2, "meta": {"to": "ssd"}}
+{"id": 208, "kind": "tier", "pg": 266, "agent": "tiering", "t_start_h": 88.0, "t_end_h": 88.583, "status": "completed", "moved_gb": 316.23, "meta": {"to": "ssd"}}
+{"id": 209, "kind": "rebal", "pg": 254, "agent": "rebalance", "t_start_h": 88.0, "t_end_h": 88.167, "status": "completed", "moved_gb": 105.94, "meta": {"src": 17, "dst": 57}}
+{"id": 210, "kind": "rebal", "pg": 80, "agent": "rebalance", "t_start_h": 88.0, "t_end_h": 88.167, "status": "completed", "moved_gb": 86.74, "meta": {"src": 17, "dst": 8}}
+{"id": 211, "kind": "rebal", "pg": 366, "agent": "rebalance", "t_start_h": 88.0, "t_end_h": 88.083, "status": "completed", "moved_gb": 76.35, "meta": {"src": 40, "dst": 8}}
+{"id": 212, "kind": "tier", "pg": 253, "agent": "tiering", "t_start_h": 90.0, "t_end_h": 90.333, "status": "completed", "moved_gb": 185.72, "meta": {"to": "ssd"}}
+{"id": 213, "kind": "tier", "pg": 133, "agent": "tiering", "t_start_h": 90.0, "t_end_h": 90.333, "status": "completed", "moved_gb": 192.59, "meta": {"to": "ssd"}}
+{"id": 214, "kind": "tier", "pg": 251, "agent": "tiering", "t_start_h": 90.0, "t_end_h": 90.333, "status": "completed", "moved_gb": 199.46, "meta": {"to": "ssd"}}
+{"id": 215, "kind": "rebal", "pg": 507, "agent": "rebalance", "t_start_h": 90.0, "t_end_h": 91.75, "status": "completed", "moved_gb": 126.9, "meta": {"src": 55, "dst": 66}}
+{"id": 216, "kind": "rebal", "pg": 365, "agent": "rebalance", "t_start_h": 90.0, "t_end_h": 91.667, "status": "completed", "moved_gb": 121.61, "meta": {"src": 55, "dst": 68}}
+{"id": 217, "kind": "rebal", "pg": 360, "agent": "rebalance", "t_start_h": 90.0, "t_end_h": 90.0, "status": "completed", "moved_gb": 71.59, "meta": {"src": 0, "dst": 56}}
+{"id": 218, "kind": "tier", "pg": 347, "agent": "tiering", "t_start_h": 92.0, "t_end_h": 93.0, "status": "completed", "moved_gb": 240.68, "meta": {"to": "ssd"}}
+{"id": 219, "kind": "tier", "pg": 502, "agent": "tiering", "t_start_h": 92.0, "t_end_h": 94.833, "status": "completed", "moved_gb": 382.28, "meta": {"to": "ssd"}}
+{"id": 220, "kind": "tier", "pg": 220, "agent": "tiering", "t_start_h": 92.0, "t_end_h": 93.0, "status": "completed", "moved_gb": 246.49, "meta": {"to": "ssd"}}
+{"id": 221, "kind": "rebal", "pg": 451, "agent": "rebalance", "t_start_h": 92.0, "t_end_h": 94.833, "status": "completed", "moved_gb": 126.55, "meta": {"src": 4, "dst": 68}}
+{"id": 222, "kind": "rebal", "pg": 71, "agent": "rebalance", "t_start_h": 92.0, "t_end_h": 94.833, "status": "completed", "moved_gb": 123.73, "meta": {"src": 4, "dst": 68}}
+{"id": 223, "kind": "rebal", "pg": 272, "agent": "rebalance", "t_start_h": 92.0, "t_end_h": 94.917, "status": "completed", "moved_gb": 134.47, "meta": {"src": 35, "dst": 68}}
+{"id": 224, "kind": "rebal", "pg": 341, "agent": "rebalance", "t_start_h": 96.0, "t_end_h": 97.583, "status": "completed", "moved_gb": 133.41, "meta": {"src": 45, "dst": 66}}
+{"id": 225, "kind": "rebal", "pg": 124, "agent": "rebalance", "t_start_h": 96.0, "t_end_h": 97.583, "status": "completed", "moved_gb": 130.77, "meta": {"src": 45, "dst": 66}}
+{"id": 226, "kind": "rebal", "pg": 502, "agent": "rebalance", "t_start_h": 96.0, "t_end_h": 96.083, "status": "completed", "moved_gb": 127.43, "meta": {"src": 8, "dst": 56}}
+{"id": 227, "kind": "tier", "pg": 420, "agent": "tiering", "t_start_h": 98.0, "t_end_h": 98.75, "status": "completed", "moved_gb": 359.03, "meta": {"to": "ssd"}}
+{"id": 228, "kind": "tier", "pg": 414, "agent": "tiering", "t_start_h": 98.0, "t_end_h": 98.75, "status": "completed", "moved_gb": 390.73, "meta": {"to": "ssd"}}
+{"id": 229, "kind": "tier", "pg": 394, "agent": "tiering", "t_start_h": 100.0, "t_end_h": 100.417, "status": "completed", "moved_gb": 203.16, "meta": {"to": "ssd"}}
+{"id": 230, "kind": "tier", "pg": 172, "agent": "tiering", "t_start_h": 100.0, "t_end_h": 100.417, "status": "completed", "moved_gb": 189.42, "meta": {"to": "ssd"}}
+{"id": 231, "kind": "tier", "pg": 210, "agent": "tiering", "t_start_h": 100.0, "t_end_h": 100.333, "status": "completed", "moved_gb": 196.82, "meta": {"to": "ssd"}}
+{"id": 232, "kind": "rebal", "pg": 414, "agent": "rebalance", "t_start_h": 100.0, "t_end_h": 100.167, "status": "completed", "moved_gb": 130.24, "meta": {"src": 40, "dst": 17}}
+{"id": 233, "kind": "rebal", "pg": 220, "agent": "rebalance", "t_start_h": 100.0, "t_end_h": 100.083, "status": "completed", "moved_gb": 82.16, "meta": {"src": 40, "dst": 32}}
+{"id": 234, "kind": "rebal", "pg": 502, "agent": "rebalance", "t_start_h": 100.0, "t_end_h": 100.167, "status": "completed", "moved_gb": 127.43, "meta": {"src": 0, "dst": 17}}
+{"id": 235, "kind": "tier", "pg": 221, "agent": "tiering", "t_start_h": 102.0, "t_end_h": 102.333, "status": "completed", "moved_gb": 201.58, "meta": {"to": "ssd"}}
+{"id": 236, "kind": "tier", "pg": 498, "agent": "tiering", "t_start_h": 102.0, "t_end_h": 102.417, "status": "completed", "moved_gb": 198.41, "meta": {"to": "ssd"}}
+{"id": 237, "kind": "tier", "pg": 163, "agent": "tiering", "t_start_h": 102.0, "t_end_h": 102.417, "status": "completed", "moved_gb": 213.73, "meta": {"to": "ssd"}}
+{"id": 238, "kind": "rebal", "pg": 356, "agent": "rebalance", "t_start_h": 102.0, "t_end_h": 103.5, "status": "completed", "moved_gb": 131.65, "meta": {"src": 61, "dst": 68}}
+{"id": 239, "kind": "rebal", "pg": 499, "agent": "rebalance", "t_start_h": 102.0, "t_end_h": 103.417, "status": "completed", "moved_gb": 123.9, "meta": {"src": 61, "dst": 67}}
+{"id": 240, "kind": "rebal", "pg": 346, "agent": "rebalance", "t_start_h": 102.0, "t_end_h": 103.5, "status": "completed", "moved_gb": 131.13, "meta": {"src": 58, "dst": 68}}
+{"id": 241, "kind": "tier", "pg": 265, "agent": "tiering", "t_start_h": 102.75, "t_end_h": 103.5, "status": "completed", "moved_gb": 206.33, "meta": {"to": "ssd"}}
+{"id": 242, "kind": "tier", "pg": 279, "agent": "tiering", "t_start_h": 102.75, "t_end_h": 103.5, "status": "completed", "moved_gb": 210.56, "meta": {"to": "ssd"}}
+{"id": 243, "kind": "tier", "pg": 17, "agent": "tiering", "t_start_h": 102.75, "t_end_h": 103.083, "status": "completed", "moved_gb": 193.12, "meta": {"to": "ssd"}}
+{"id": 244, "kind": "rebuild", "pg": 19, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.333, "status": "completed", "moved_gb": 116.68, "meta": {}}
+{"id": 245, "kind": "rebuild", "pg": 38, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.417, "status": "completed", "moved_gb": 74.24, "meta": {}}
+{"id": 246, "kind": "rebuild", "pg": 49, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.0, "status": "completed", "moved_gb": 90.26, "meta": {}}
+{"id": 247, "kind": "rebuild", "pg": 59, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.667, "status": "completed", "moved_gb": 116.33, "meta": {}}
+{"id": 248, "kind": "rebuild", "pg": 102, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.25, "status": "completed", "moved_gb": 122.32, "meta": {}}
+{"id": 249, "kind": "rebuild", "pg": 130, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.583, "status": "completed", "moved_gb": 102.24, "meta": {}}
+{"id": 250, "kind": "rebuild", "pg": 146, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.167, "status": "completed", "moved_gb": 94.14, "meta": {}}
+{"id": 251, "kind": "rebuild", "pg": 168, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.75, "status": "completed", "moved_gb": 98.01, "meta": {}}
+{"id": 252, "kind": "rebuild", "pg": 187, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.75, "status": "completed", "moved_gb": 102.95, "meta": {}}
+{"id": 253, "kind": "rebuild", "pg": 201, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.833, "status": "completed", "moved_gb": 102.42, "meta": {}}
+{"id": 254, "kind": "rebuild", "pg": 269, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.667, "status": "completed", "moved_gb": 102.77, "meta": {}}
+{"id": 255, "kind": "rebuild", "pg": 297, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.917, "status": "completed", "moved_gb": 130.42, "meta": {}}
+{"id": 256, "kind": "rebuild", "pg": 312, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.167, "status": "completed", "moved_gb": 116.15, "meta": {}}
+{"id": 257, "kind": "rebuild", "pg": 326, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.25, "status": "completed", "moved_gb": 126.37, "meta": {}}
+{"id": 258, "kind": "rebuild", "pg": 338, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.75, "status": "completed", "moved_gb": 124.96, "meta": {}}
+{"id": 259, "kind": "rebuild", "pg": 365, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.75, "status": "completed", "moved_gb": 121.61, "meta": {}}
+{"id": 260, "kind": "rebuild", "pg": 391, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.5, "status": "completed", "moved_gb": 87.97, "meta": {}}
+{"id": 261, "kind": "rebuild", "pg": 393, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.0, "status": "completed", "moved_gb": 88.5, "meta": {}}
+{"id": 262, "kind": "rebuild", "pg": 416, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.75, "status": "completed", "moved_gb": 101.18, "meta": {}}
+{"id": 263, "kind": "rebuild", "pg": 436, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.583, "status": "completed", "moved_gb": 93.43, "meta": {}}
+{"id": 264, "kind": "rebuild", "pg": 440, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.0, "status": "completed", "moved_gb": 90.09, "meta": {}}
+{"id": 265, "kind": "rebuild", "pg": 462, "agent": "repair", "t_start_h": 104.0, "t_end_h": 104.417, "status": "completed", "moved_gb": 69.13, "meta": {}}
+{"id": 266, "kind": "rebuild", "pg": 477, "agent": "repair", "t_start_h": 104.0, "t_end_h": 106.0, "status": "completed", "moved_gb": 118.8, "meta": {}}
+{"id": 267, "kind": "rebuild", "pg": 496, "agent": "repair", "t_start_h": 104.0, "t_end_h": 105.917, "status": "completed", "moved_gb": 108.76, "meta": {}}
+{"id": 268, "kind": "rebuild", "pg": 13, "agent": "repair", "t_start_h": 109.5, "t_end_h": 109.917, "status": "completed", "moved_gb": 68.25, "meta": {}}
+{"id": 269, "kind": "rebuild", "pg": 15, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.75, "status": "completed", "moved_gb": 105.59, "meta": {}}
+{"id": 270, "kind": "rebuild", "pg": 56, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.5, "status": "completed", "moved_gb": 87.09, "meta": {}}
+{"id": 271, "kind": "rebuild", "pg": 111, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.5, "status": "completed", "moved_gb": 91.5, "meta": {}}
+{"id": 272, "kind": "rebuild", "pg": 135, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.667, "status": "completed", "moved_gb": 94.32, "meta": {}}
+{"id": 273, "kind": "rebuild", "pg": 150, "agent": "repair", "t_start_h": 109.5, "t_end_h": 111.5, "status": "completed", "moved_gb": 115.98, "meta": {}}
+{"id": 274, "kind": "rebuild", "pg": 169, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.917, "status": "completed", "moved_gb": 128.66, "meta": {}}
+{"id": 275, "kind": "rebuild", "pg": 207, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.833, "status": "completed", "moved_gb": 89.74, "meta": {}}
+{"id": 276, "kind": "rebuild", "pg": 224, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.083, "status": "completed", "moved_gb": 105.06, "meta": {}}
+{"id": 277, "kind": "rebuild", "pg": 244, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.75, "status": "completed", "moved_gb": 102.59, "meta": {}}
+{"id": 278, "kind": "rebuild", "pg": 267, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.833, "status": "completed", "moved_gb": 120.56, "meta": {}}
+{"id": 279, "kind": "rebuild", "pg": 298, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.75, "status": "completed", "moved_gb": 106.12, "meta": {}}
+{"id": 280, "kind": "rebuild", "pg": 311, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.417, "status": "completed", "moved_gb": 83.22, "meta": {}}
+{"id": 281, "kind": "rebuild", "pg": 337, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.667, "status": "completed", "moved_gb": 116.51, "meta": {}}
+{"id": 282, "kind": "rebuild", "pg": 367, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.75, "status": "completed", "moved_gb": 101.89, "meta": {}}
+{"id": 283, "kind": "rebuild", "pg": 377, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.25, "status": "completed", "moved_gb": 124.26, "meta": {}}
+{"id": 284, "kind": "rebuild", "pg": 391, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.5, "status": "completed", "moved_gb": 87.97, "meta": {}}
+{"id": 285, "kind": "rebuild", "pg": 413, "agent": "repair", "t_start_h": 109.5, "t_end_h": 111.5, "status": "completed", "moved_gb": 113.16, "meta": {}}
+{"id": 286, "kind": "rebuild", "pg": 439, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.0, "status": "completed", "moved_gb": 92.38, "meta": {}}
+{"id": 287, "kind": "rebuild", "pg": 451, "agent": "repair", "t_start_h": 109.5, "t_end_h": 111.583, "status": "completed", "moved_gb": 126.55, "meta": {}}
+{"id": 288, "kind": "rebuild", "pg": 468, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.083, "status": "completed", "moved_gb": 89.56, "meta": {}}
+{"id": 289, "kind": "rebuild", "pg": 492, "agent": "repair", "t_start_h": 109.5, "t_end_h": 110.917, "status": "completed", "moved_gb": 127.6, "meta": {}}
+{"id": 290, "kind": "rebuild", "pg": 510, "agent": "repair", "t_start_h": 110.0, "t_end_h": 111.417, "status": "completed", "moved_gb": 111.93, "meta": {}}
+{"id": 291, "kind": "rebal", "pg": 356, "agent": "rebalance", "t_start_h": 114.833, "t_end_h": 116.917, "status": "completed", "moved_gb": 131.65, "meta": {"src": 11, "dst": 69}}
+{"id": 292, "kind": "rebal", "pg": 24, "agent": "rebalance", "t_start_h": 114.833, "t_end_h": 116.917, "status": "completed", "moved_gb": 127.95, "meta": {"src": 11, "dst": 69}}
+{"id": 293, "kind": "rebal", "pg": 451, "agent": "rebalance", "t_start_h": 114.833, "t_end_h": 116.917, "status": "completed", "moved_gb": 126.55, "meta": {"src": 18, "dst": 69}}
+{"id": 294, "kind": "rebal", "pg": 231, "agent": "rebalance", "t_start_h": 118.0, "t_end_h": 119.5, "status": "completed", "moved_gb": 125.84, "meta": {"src": 2, "dst": 69}}
+{"id": 295, "kind": "rebal", "pg": 497, "agent": "rebalance", "t_start_h": 118.0, "t_end_h": 119.5, "status": "completed", "moved_gb": 125.67, "meta": {"src": 2, "dst": 69}}
+{"id": 296, "kind": "rebal", "pg": 389, "agent": "rebalance", "t_start_h": 118.0, "t_end_h": 118.75, "status": "completed", "moved_gb": 127.78, "meta": {"src": 21, "dst": 67}}
+{"id": 297, "kind": "rebal", "pg": 312, "agent": "rebalance", "t_start_h": 120.0, "t_end_h": 121.917, "status": "completed", "moved_gb": 116.15, "meta": {"src": 18, "dst": 69}}
+{"id": 298, "kind": "rebal", "pg": 150, "agent": "rebalance", "t_start_h": 120.0, "t_end_h": 121.917, "status": "completed", "moved_gb": 115.98, "meta": {"src": 18, "dst": 69}}
+{"id": 299, "kind": "rebal", "pg": 358, "agent": "rebalance", "t_start_h": 120.0, "t_end_h": 122.0, "status": "completed", "moved_gb": 130.6, "meta": {"src": 26, "dst": 69}}
+{"id": 300, "kind": "rebal", "pg": 109, "agent": "rebalance", "t_start_h": 121.667, "t_end_h": 123.167, "status": "completed", "moved_gb": 129.19, "meta": {"src": 27, "dst": 70}}
+{"id": 301, "kind": "rebal", "pg": 87, "agent": "rebalance", "t_start_h": 121.667, "t_end_h": 123.167, "status": "completed", "moved_gb": 129.01, "meta": {"src": 27, "dst": 70}}
+{"id": 302, "kind": "rebuild", "pg": 7, "agent": "repair", "t_start_h": 124.0, "t_end_h": 127.167, "status": "completed", "moved_gb": 129.54, "meta": {}}
+{"id": 303, "kind": "rebuild", "pg": 12, "agent": "repair", "t_start_h": 124.0, "t_end_h": 125.417, "status": "completed", "moved_gb": 134.65, "meta": {}}
+{"id": 304, "kind": "rebuild", "pg": 112, "agent": "repair", "t_start_h": 124.0, "t_end_h": 125.583, "status": "completed", "moved_gb": 134.3, "meta": {}}
+{"id": 305, "kind": "rebuild", "pg": 157, "agent": "repair", "t_start_h": 124.0, "t_end_h": 125.583, "status": "completed", "moved_gb": 134.12, "meta": {}}
+{"id": 306, "kind": "rebuild", "pg": 171, "agent": "repair", "t_start_h": 124.0, "t_end_h": 125.167, "status": "completed", "moved_gb": 133.24, "meta": {}}
+{"id": 307, "kind": "rebuild", "pg": 264, "agent": "repair", "t_start_h": 124.0, "t_end_h": 124.833, "status": "completed", "moved_gb": 73.88, "meta": {}}
+{"id": 308, "kind": "rebuild", "pg": 272, "agent": "repair", "t_start_h": 124.0, "t_end_h": 124.75, "status": "completed", "moved_gb": 134.47, "meta": {}}
+{"id": 309, "kind": "rebuild", "pg": 294, "agent": "repair", "t_start_h": 124.0, "t_end_h": 127.167, "status": "completed", "moved_gb": 128.31, "meta": {}}
+{"id": 310, "kind": "rebuild", "pg": 309, "agent": "repair", "t_start_h": 124.0, "t_end_h": 127.167, "status": "completed", "moved_gb": 132.89, "meta": {}}
+{"id": 311, "kind": "rebuild", "pg": 330, "agent": "repair", "t_start_h": 124.0, "t_end_h": 125.583, "status": "completed", "moved_gb": 129.72, "meta": {}}
+{"id": 312, "kind": "rebuild", "pg": 332, "agent": "repair", "t_start_h": 124.0, "t_end_h": 125.917, "status": "completed", "moved_gb": 127.07, "meta": {}}
+{"id": 313, "kind": "rebuild", "pg": 336, "agent": "repair", "t_start_h": 124.0, "t_end_h": 124.833, "status": "completed", "moved_gb": 130.07, "meta": {}}
+{"id": 314, "kind": "rebuild", "pg": 358, "agent": "repair", "t_start_h": 124.0, "t_end_h": 125.167, "status": "completed", "moved_gb": 130.6, "meta": {}}
+{"id": 315, "kind": "rebuild", "pg": 363, "agent": "repair", "t_start_h": 124.0, "t_end_h": 127.083, "status": "completed", "moved_gb": 124.43, "meta": {}}
+{"id": 316, "kind": "rebuild", "pg": 374, "agent": "repair", "t_start_h": 124.0, "t_end_h": 125.583, "status": "completed", "moved_gb": 133.59, "meta": {}}
+{"id": 317, "kind": "rebuild", "pg": 474, "agent": "repair", "t_start_h": 124.0, "t_end_h": 126.0, "status": "completed", "moved_gb": 133.77, "meta": {}}
+{"id": 318, "kind": "rebal", "pg": 508, "agent": "rebalance", "t_start_h": 128.0, "t_end_h": 135.25, "status": "completed", "moved_gb": 135.0, "meta": {"src": 34, "dst": 70}}
+{"id": 319, "kind": "rebal", "pg": 309, "agent": "rebalance", "t_start_h": 128.0, "t_end_h": 135.25, "status": "completed", "moved_gb": 132.89, "meta": {"src": 34, "dst": 70}}
+{"id": 320, "kind": "rebal", "pg": 157, "agent": "rebalance", "t_start_h": 128.0, "t_end_h": 129.417, "status": "completed", "moved_gb": 134.12, "meta": {"src": 50, "dst": 70}}
+{"id": 321, "kind": "rebal", "pg": 332, "agent": "rebalance", "t_start_h": 136.0, "t_end_h": 137.333, "status": "completed", "moved_gb": 127.07, "meta": {"src": 19, "dst": 71}}
+{"id": 322, "kind": "rebal", "pg": 488, "agent": "rebalance", "t_start_h": 136.0, "t_end_h": 136.667, "status": "completed", "moved_gb": 123.2, "meta": {"src": 3, "dst": 70}}
+{"id": 323, "kind": "rebal", "pg": 336, "agent": "rebalance", "t_start_h": 136.0, "t_end_h": 137.417, "status": "completed", "moved_gb": 130.07, "meta": {"src": 22, "dst": 71}}
+{"id": 324, "kind": "rebal", "pg": 389, "agent": "rebalance", "t_start_h": 138.0, "t_end_h": 140.083, "status": "completed", "moved_gb": 127.78, "meta": {"src": 11, "dst": 71}}
+{"id": 325, "kind": "rebal", "pg": 492, "agent": "rebalance", "t_start_h": 138.0, "t_end_h": 140.083, "status": "completed", "moved_gb": 127.6, "meta": {"src": 11, "dst": 71}}
+{"id": 326, "kind": "rebal", "pg": 102, "agent": "rebalance", "t_start_h": 138.0, "t_end_h": 140.0, "status": "completed", "moved_gb": 122.32, "meta": {"src": 21, "dst": 71}}
+{"id": 327, "kind": "rebal", "pg": 108, "agent": "rebalance", "t_start_h": 142.0, "t_end_h": 144.083, "status": "completed", "moved_gb": 127.25, "meta": {"src": 30, "dst": 71}}
+{"id": 328, "kind": "rebal", "pg": 475, "agent": "rebalance", "t_start_h": 142.0, "t_end_h": 144.0, "status": "completed", "moved_gb": 122.5, "meta": {"src": 30, "dst": 71}}
+{"id": 329, "kind": "rebal", "pg": 103, "agent": "rebalance", "t_start_h": 142.0, "t_end_h": 144.083, "status": "completed", "moved_gb": 132.53, "meta": {"src": 50, "dst": 71}}
+{"id": 330, "kind": "rebal", "pg": 24, "agent": "rebalance", "t_start_h": 146.0, "t_end_h": 148.167, "status": "completed", "moved_gb": 127.95, "meta": {"src": 58, "dst": 70}}
+{"id": 331, "kind": "rebal", "pg": 326, "agent": "rebalance", "t_start_h": 146.0, "t_end_h": 148.167, "status": "completed", "moved_gb": 126.37, "meta": {"src": 58, "dst": 70}}
+{"id": 332, "kind": "rebal", "pg": 358, "agent": "rebalance", "t_start_h": 146.0, "t_end_h": 148.0, "status": "completed", "moved_gb": 130.6, "meta": {"src": 19, "dst": 70}}
+{"id": 333, "kind": "tier", "pg": 307, "agent": "tiering", "t_start_h": 150.0, "t_end_h": 150.583, "status": "completed", "moved_gb": 256.53, "meta": {"to": "ssd"}}
+{"id": 334, "kind": "tier", "pg": 99, "agent": "tiering", "t_start_h": 150.0, "t_end_h": 150.417, "status": "completed", "moved_gb": 197.88, "meta": {"to": "ssd"}}
+{"id": 335, "kind": "tier", "pg": 429, "agent": "tiering", "t_start_h": 150.0, "t_end_h": 150.417, "status": "completed", "moved_gb": 195.23, "meta": {"to": "ssd"}}
+{"id": 336, "kind": "rebal", "pg": 231, "agent": "rebalance", "t_start_h": 150.0, "t_end_h": 151.75, "status": "completed", "moved_gb": 125.84, "meta": {"src": 26, "dst": 70}}
+{"id": 337, "kind": "rebal", "pg": 338, "agent": "rebalance", "t_start_h": 150.0, "t_end_h": 151.75, "status": "completed", "moved_gb": 124.96, "meta": {"src": 26, "dst": 71}}
+{"id": 338, "kind": "rebal", "pg": 474, "agent": "rebalance", "t_start_h": 150.0, "t_end_h": 151.333, "status": "completed", "moved_gb": 133.77, "meta": {"src": 10, "dst": 71}}
+{"id": 339, "kind": "tier", "pg": 308, "agent": "tiering", "t_start_h": 152.0, "t_end_h": 153.0, "status": "completed", "moved_gb": 194.18, "meta": {"to": "ssd"}}
+{"id": 340, "kind": "tier", "pg": 13, "agent": "tiering", "t_start_h": 152.0, "t_end_h": 153.333, "status": "completed", "moved_gb": 204.75, "meta": {"to": "ssd"}}
+{"id": 341, "kind": "tier", "pg": 27, "agent": "tiering", "t_start_h": 152.0, "t_end_h": 153.0, "status": "completed", "moved_gb": 197.35, "meta": {"to": "ssd"}}
+{"id": 342, "kind": "rebal", "pg": 322, "agent": "rebalance", "t_start_h": 152.0, "t_end_h": 153.583, "status": "completed", "moved_gb": 129.89, "meta": {"src": 38, "dst": 69}}
+{"id": 343, "kind": "rebal", "pg": 378, "agent": "rebalance", "t_start_h": 152.0, "t_end_h": 153.917, "status": "completed", "moved_gb": 129.36, "meta": {"src": 38, "dst": 71}}
+{"id": 344, "kind": "rebal", "pg": 144, "agent": "rebalance", "t_start_h": 152.0, "t_end_h": 153.75, "status": "completed", "moved_gb": 132.18, "meta": {"src": 62, "dst": 71}}
+{"id": 345, "kind": "tier", "pg": 119, "agent": "tiering", "t_start_h": 154.0, "t_end_h": 154.5, "status": "completed", "moved_gb": 196.29, "meta": {"to": "ssd"}}
+{"id": 346, "kind": "tier", "pg": 333, "agent": "tiering", "t_start_h": 154.0, "t_end_h": 154.5, "status": "completed", "moved_gb": 202.1, "meta": {"to": "ssd"}}
+{"id": 347, "kind": "tier", "pg": 82, "agent": "tiering", "t_start_h": 154.0, "t_end_h": 155.25, "status": "completed", "moved_gb": 202.63, "meta": {"to": "ssd"}}
+{"id": 348, "kind": "rebal", "pg": 288, "agent": "rebalance", "t_start_h": 154.0, "t_end_h": 156.167, "status": "completed", "moved_gb": 128.84, "meta": {"src": 63, "dst": 69}}
+{"id": 349, "kind": "rebal", "pg": 169, "agent": "rebalance", "t_start_h": 154.0, "t_end_h": 156.167, "status": "completed", "moved_gb": 128.66, "meta": {"src": 63, "dst": 69}}
+{"id": 350, "kind": "rebal", "pg": 423, "agent": "rebalance", "t_start_h": 154.0, "t_end_h": 156.083, "status": "completed", "moved_gb": 125.49, "meta": {"src": 2, "dst": 69}}
+{"id": 351, "kind": "tier", "pg": 185, "agent": "tiering", "t_start_h": 158.0, "t_end_h": 158.833, "status": "completed", "moved_gb": 205.8, "meta": {"to": "ssd"}}
+{"id": 352, "kind": "tier", "pg": 125, "agent": "tiering", "t_start_h": 158.0, "t_end_h": 158.75, "status": "completed", "moved_gb": 198.93, "meta": {"to": "ssd"}}
+{"id": 353, "kind": "tier", "pg": 457, "agent": "tiering", "t_start_h": 158.0, "t_end_h": 158.833, "status": "completed", "moved_gb": 207.92, "meta": {"to": "ssd"}}
+{"id": 354, "kind": "rebal", "pg": 50, "agent": "rebalance", "t_start_h": 158.0, "t_end_h": 159.583, "status": "completed", "moved_gb": 124.61, "meta": {"src": 20, "dst": 70}}
+{"id": 355, "kind": "rebal", "pg": 377, "agent": "rebalance", "t_start_h": 158.0, "t_end_h": 159.583, "status": "completed", "moved_gb": 124.26, "meta": {"src": 20, "dst": 70}}
+{"id": 356, "kind": "rebal", "pg": 297, "agent": "rebalance", "t_start_h": 158.0, "t_end_h": 158.917, "status": "completed", "moved_gb": 130.42, "meta": {"src": 6, "dst": 71}}
+{"id": 357, "kind": "tier", "pg": 398, "agent": "tiering", "t_start_h": 160.0, "t_end_h": 160.5, "status": "completed", "moved_gb": 215.31, "meta": {"to": "ssd"}}
+{"id": 358, "kind": "rebal", "pg": 103, "agent": "rebalance", "t_start_h": 160.0, "t_end_h": 161.75, "status": "completed", "moved_gb": 132.53, "meta": {"src": 59, "dst": 70}}
+{"id": 359, "kind": "rebal", "pg": 489, "agent": "rebalance", "t_start_h": 160.0, "t_end_h": 161.667, "status": "completed", "moved_gb": 122.85, "meta": {"src": 59, "dst": 69}}
+{"id": 360, "kind": "rebal", "pg": 112, "agent": "rebalance", "t_start_h": 160.0, "t_end_h": 161.417, "status": "completed", "moved_gb": 134.3, "meta": {"src": 28, "dst": 70}}
+{"id": 361, "kind": "tier", "pg": 431, "agent": "tiering", "t_start_h": 162.0, "t_end_h": 162.417, "status": "completed", "moved_gb": 201.05, "meta": {"to": "ssd"}}
+{"id": 362, "kind": "tier", "pg": 290, "agent": "tiering", "t_start_h": 162.0, "t_end_h": 162.667, "status": "completed", "moved_gb": 217.43, "meta": {"to": "ssd"}}
+{"id": 363, "kind": "rebal", "pg": 84, "agent": "rebalance", "t_start_h": 162.0, "t_end_h": 164.583, "status": "completed", "moved_gb": 133.94, "meta": {"src": 44, "dst": 71}}
+{"id": 364, "kind": "rebal", "pg": 169, "agent": "rebalance", "t_start_h": 162.0, "t_end_h": 164.583, "status": "completed", "moved_gb": 128.66, "meta": {"src": 44, "dst": 71}}
+{"id": 365, "kind": "rebal", "pg": 171, "agent": "rebalance", "t_start_h": 162.0, "t_end_h": 164.583, "status": "completed", "moved_gb": 133.24, "meta": {"src": 3, "dst": 71}}

@@ -1,0 +1,133 @@
+{
+ "actions_by_status": {
+  "refused": 26,
+  "started": 317
+ },
+ "actions_total": 343,
+ "arch": "rules_lease",
+ "at_risk_pg_h": 140.5,
+ "c1": 0,
+ "c2": 0,
+ "c3": 14,
+ "calls": 0,
+ "completion_tokens": 0,
+ "config": {
+  "bg_frac": 0.5,
+  "epoch_h": 2.0,
+  "failures": 8,
+  "hdd_bw_mbs": 200.0,
+  "hdd_cap_gb": 4000.0,
+  "hdd_per_node": 6,
+  "hdd_service_ms": 6.0,
+  "horizon_h": 168,
+  "init_ssd_fill": 0.6,
+  "lease_ttl_h": 2.0,
+  "n_pgs": 512,
+  "nic_bw_mbs": 1250.0,
+  "nodes": 8,
+  "opt_slots": 1,
+  "pg_mean_gb": 90.0,
+  "replace_delay_h": 12.0,
+  "replicas": 3,
+  "rho_cap": 0.95,
+  "ssd_bw_mbs": 1500.0,
+  "ssd_cap_gb": 1920.0,
+  "ssd_per_node": 2,
+  "ssd_service_ms": 0.1,
+  "step_s": 300,
+  "target_hdd_fg_util": 0.3,
+  "warmup_h": 24
+ },
+ "conflicts_per_day": 2.0,
+ "critical_pg_h": 0.0,
+ "data_loss_pgs": 0,
+ "epochs": 100,
+ "failure_records": [
+  {
+   "date": "2025-01-17",
+   "model": "TOSHIBA MG07ACA14TA"
+  },
+  {
+   "date": "2025-02-18",
+   "model": "ST8000NM0055"
+  },
+  {
+   "date": "2025-02-25",
+   "model": "ST8000DM002"
+  },
+  {
+   "date": "2025-01-21",
+   "model": "WDC WUH721816ALE6L4"
+  },
+  {
+   "date": "2025-02-06",
+   "model": "ST8000DM002"
+  },
+  {
+   "date": "2025-01-29",
+   "model": "ST14000NM001G"
+  },
+  {
+   "date": "2025-01-26",
+   "model": "WDC WUH721816ALE6L4"
+  },
+  {
+   "date": "2025-03-02",
+   "model": "TOSHIBA MG07ACA14TEY"
+  }
+ ],
+ "failure_times_h": [
+  31.126,
+  38.774,
+  48.151,
+  53.135,
+  67.355,
+  90.513,
+  104.277,
+  112.037
+ ],
+ "failures": 8,
+ "fg_scale": 701.9333456982636,
+ "hdd_fill_std_end": 0.12174,
+ "hdd_fill_std_mean": 0.10803,
+ "lease_expired": 3,
+ "lease_refusals": 26,
+ "lease_revocations": 0,
+ "llm_seconds": 0,
+ "malformed_actions": 0,
+ "model": "none",
+ "op_inferred": 0,
+ "ops_by_status": {
+  "rebal:completed": 90,
+  "rebal:expired": 1,
+  "rebuild:completed": 210,
+  "tier:completed": 14,
+  "tier:expired": 2
+ },
+ "overrides": [
+  "bg_frac=0.5"
+ ],
+ "p99_ms": 37.024,
+ "prompt_tokens": 0,
+ "seed": 6,
+ "ssd_ops_share": 0.6541,
+ "started_by_agent": {
+  "rebalance": 91,
+  "repair": 210,
+  "tiering": 16
+ },
+ "tb_done": {
+  "rebal": 11.6768,
+  "rebuild": 20.6996,
+  "tier": 3.92
+ },
+ "tb_wasted": {
+  "rebal": 0.0,
+  "rebuild": 0.0,
+  "tier": 0.0976
+ },
+ "tokens_per_day": 0.0,
+ "unparsed_calls": 0,
+ "wall_s": 3.0,
+ "window_start_h": 144
+}
