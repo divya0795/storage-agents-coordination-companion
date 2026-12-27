@@ -4,6 +4,14 @@ title: "Companion archive for: Agents That Share a Storage Cluster: Coordinating
 type: software
 license: CC-BY-4.0
 license-url: "https://github.com/divya0795/storage-agents-coordination-companion/blob/main/LICENSE"
+repository-code: "https://github.com/divya0795/storage-agents-coordination-companion"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25678776"
+    description: "Concept DOI on Zenodo (always resolves to the latest version)"
+  - type: doi
+    value: "10.5281/zenodo.25678777"
+    description: "Version DOI on Zenodo for v1.0.1"
 authors:
   - family-names: Chukkapalli
     given-names: Divya

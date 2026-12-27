@@ -4,6 +4,11 @@ Simulator, agent prompts and tools, raw model calls, results and analysis script
 *Agents That Share a Storage Cluster: Coordinating Language-Model Agents for Tiering, Repair and
 Rebalancing* (Chukkapalli). Code is MIT-licensed and data CC BY 4.0 (see `LICENSE`).
 
+**Deposit.** Permanently archived on Zenodo under the concept DOI
+[10.5281/zenodo.25678776](https://doi.org/10.5281/zenodo.25678776) (always resolves to the latest
+version; v1.0.1 specifically: [10.5281/zenodo.25678777](https://doi.org/10.5281/zenodo.25678777)).
+Source mirror at <https://github.com/divya0795/storage-agents-coordination-companion>.
+
 ## Layout
 
 | Path | What it is |
